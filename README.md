@@ -19,6 +19,7 @@
 > *Sorted by last push · updated daily*
 
 <!-- projects starts -->
+* [java-programming](https://github.com/joseantoniopastorrivera-dev/java-programming) - Java programming coursework, exercises and projects for 1st year of DAM · `Java` · 2026-11-28
 * [business-management-systems](https://github.com/joseantoniopastorrivera-dev/business-management-systems) - ERP coursework with Odoo 17: installation, configuration, modules and custom development… · `JavaScript` · 2026-11-27
 * [sustainability-in-productive-systems](https://github.com/joseantoniopastorrivera-dev/sustainability-in-productive-systems) - Applied sustainability coursework: eco-efficiency, circular economy and environmental… · 2026-11-27
 * [services-and-processes-programming](https://github.com/joseantoniopastorrivera-dev/services-and-processes-programming) - Multithreading, concurrent processes, network sockets and secure services coursework for… · `Java` · 2026-11-27
@@ -26,7 +27,6 @@
 * [professional-english](https://github.com/joseantoniopastorrivera-dev/professional-english) - Technical English coursework: reading, grammar, vocabulary and professional communication… · 2026-11-27
 * [personal-employability-pathway-ii](https://github.com/joseantoniopastorrivera-dev/personal-employability-pathway-ii) - Entrepreneurship project (Diabetes Tracker App business plan) and job search coursework… · 2026-11-27
 * [personal-employability-pathway-i](https://github.com/joseantoniopastorrivera-dev/personal-employability-pathway-i) - Labor law, occupational risk prevention, career planning and CVs coursework for 1st year… · 2026-11-27
-* [mysql-databases](https://github.com/joseantoniopastorrivera-dev/mysql-databases) - Database design, SQL programming and administration coursework for 1st year of DAM · 2026-11-27
 <!-- projects ends -->
 
 </td>
@@ -37,14 +37,14 @@
 > *What I shipped most recently*
 
 <!-- commits starts -->
+* [Merge pull request #4 from…](https://github.com/joseantoniopastorrivera-dev/java-programming/commit/b35dc6f5623ac937d990ebe943eb374795d351e7) in **java-programming** · 2026-11-28
+* [docs(PROG): list the November 2026 exercise extensions in the README](https://github.com/joseantoniopastorrivera-dev/java-programming/commit/1553330155491291396fcfce4e1781c002a32910) in **java-programming** · 2026-11-28
+* [feat(PROG): add hangman minigame](https://github.com/joseantoniopastorrivera-dev/java-programming/commit/0c35dfcc162615c4411602224fcbe6e7a5df7cd5) in **java-programming** · 2026-11-28
 * [Merge pull request #5 from…](https://github.com/joseantoniopastorrivera-dev/business-management-systems/commit/c0a8022695573a766db3e83909da1c12d55bf1c0) in **business-management-systems** · 2026-11-27
 * [docs(SGE): regenerate the full v4 report in OpenDocument with the account 410…](https://github.com/joseantoniopastorrivera-dev/business-management-systems/commit/0934f25a0a622f92d9121f46462fb148d6fb8857) in **business-management-systems** · 2026-11-27
 * [docs(SGE): regenerate the full v4 report in Word with the account 410 fix](https://github.com/joseantoniopastorrivera-dev/business-management-systems/commit/99eddd79abe8582b9b7b3f3bee6f34cb6655a2d1) in **business-management-systems** · 2026-11-27
 * [Merge pull request #3 from joseantoniopastorrivera-dev/docs-claude-md-cleanup](https://github.com/joseantoniopastorrivera-dev/sustainability-in-productive-systems/commit/898043b270c05c1e561a74192ccf6de70e1b6599) in **sustainability-in-productive-systems** · 2026-11-27
 * [Merge pull request #4 from joseantoniopastorrivera-dev/docs-claude-md-cleanup](https://github.com/joseantoniopastorrivera-dev/services-and-processes-programming/commit/fd0e5ff512967e2eb90ad4bd42feca012e00dd24) in **services-and-processes-programming** · 2026-11-27
-* [Merge pull request #3 from joseantoniopastorrivera-dev/docs-claude-md-cleanup](https://github.com/joseantoniopastorrivera-dev/python-programming/commit/47899aadc51961a227ca7fdcf55e9aa7fdada88e) in **python-programming** · 2026-11-27
-* [Merge pull request #3 from joseantoniopastorrivera-dev/docs-claude-md-cleanup](https://github.com/joseantoniopastorrivera-dev/professional-english/commit/d100db247c29c81837af9cbefe91b57311161189) in **professional-english** · 2026-11-27
-* [docs(claude): add the GitHub commit rule to the shared block](https://github.com/joseantoniopastorrivera-dev/sustainability-in-productive-systems/commit/9db5c28c8576b8fa348cdfc0ccfddf38bf16ecd6) in **sustainability-in-productive-systems** · 2026-11-27
 <!-- commits ends -->
 
 </td>
