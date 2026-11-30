@@ -19,7 +19,7 @@
 > *Sorted by last push · updated daily*
 
 <!-- projects starts -->
-* [java-programming](https://github.com/joseantoniopastorrivera-dev/java-programming) - Java programming coursework, exercises and projects for 1st year of DAM · `Java` · 2026-11-28
+* [java-programming](https://github.com/joseantoniopastorrivera-dev/java-programming) - Java programming coursework, exercises and projects for 1st year of DAM · `Java` · 2026-11-29
 * [business-management-systems](https://github.com/joseantoniopastorrivera-dev/business-management-systems) - ERP coursework with Odoo 17: installation, configuration, modules and custom development… · `JavaScript` · 2026-11-27
 * [sustainability-in-productive-systems](https://github.com/joseantoniopastorrivera-dev/sustainability-in-productive-systems) - Applied sustainability coursework: eco-efficiency, circular economy and environmental… · 2026-11-27
 * [services-and-processes-programming](https://github.com/joseantoniopastorrivera-dev/services-and-processes-programming) - Multithreading, concurrent processes, network sockets and secure services coursework for… · `Java` · 2026-11-27
@@ -37,9 +37,9 @@
 > *What I shipped most recently*
 
 <!-- commits starts -->
-* [Merge pull request #4 from…](https://github.com/joseantoniopastorrivera-dev/java-programming/commit/b35dc6f5623ac937d990ebe943eb374795d351e7) in **java-programming** · 2026-11-28
-* [docs(PROG): list the November 2026 exercise extensions in the README](https://github.com/joseantoniopastorrivera-dev/java-programming/commit/1553330155491291396fcfce4e1781c002a32910) in **java-programming** · 2026-11-28
-* [feat(PROG): add hangman minigame](https://github.com/joseantoniopastorrivera-dev/java-programming/commit/0c35dfcc162615c4411602224fcbe6e7a5df7cd5) in **java-programming** · 2026-11-28
+* [Merge pull request #5 from…](https://github.com/joseantoniopastorrivera-dev/java-programming/commit/3835deab435120ae8fab54bd503c666b79b07fca) in **java-programming** · 2026-11-29
+* [feat(PROG): add Caesar cipher with brute-force breaking](https://github.com/joseantoniopastorrivera-dev/java-programming/commit/5ff0d0494cc71c7bff881cbaddda575618a66f38) in **java-programming** · 2026-11-29
+* [test(PROG): add demo program for the hotel mock exam](https://github.com/joseantoniopastorrivera-dev/java-programming/commit/bf3fda36fb2c0e732fb21201118fa6bf09a6a40a) in **java-programming** · 2026-11-29
 * [Merge pull request #5 from…](https://github.com/joseantoniopastorrivera-dev/business-management-systems/commit/c0a8022695573a766db3e83909da1c12d55bf1c0) in **business-management-systems** · 2026-11-27
 * [docs(SGE): regenerate the full v4 report in OpenDocument with the account 410…](https://github.com/joseantoniopastorrivera-dev/business-management-systems/commit/0934f25a0a622f92d9121f46462fb148d6fb8857) in **business-management-systems** · 2026-11-27
 * [docs(SGE): regenerate the full v4 report in Word with the account 410 fix](https://github.com/joseantoniopastorrivera-dev/business-management-systems/commit/99eddd79abe8582b9b7b3f3bee6f34cb6655a2d1) in **business-management-systems** · 2026-11-27
