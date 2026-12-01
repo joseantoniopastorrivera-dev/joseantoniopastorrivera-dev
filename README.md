@@ -5,7 +5,6 @@
 📍 Alcalá de Henares, Madrid · 🎓 DAM 2025-27 · 💼 Looking for internships · 📧 [joseantoniopastorrivera@gmail.com](mailto:joseantoniopastorrivera@gmail.com)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-José%20Antonio%20Pastor-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jose-antonio-pastor-rivera)
-[![YouTube](https://img.shields.io/badge/YouTube-@derHirteMusic-FF0000?style=flat&logo=youtube&logoColor=white)](https://www.youtube.com/@derHirtemusic)
 [![GitHub followers](https://img.shields.io/github/followers/joseantoniopastorrivera-dev?style=flat&logo=github&label=followers)](https://github.com/joseantoniopastorrivera-dev)
 
 ---
@@ -65,7 +64,7 @@
 - 💼 **Open to work:** seeking internships this year in software development, databases or tech environments.
 - 👯 **I'm looking to collaborate on:** software projects, cross-platform apps or interesting tech initiatives.
 - 💬 **Ask me about:** Java (JDBC, concurrency, Swing), Python, SQL/MySQL, Unity, Claude Code skills or my class repositories.
-- ⚡ **Fun facts:** techno DJ and creator of the *WeekCast* podcast as **[@derHirteMusic](https://www.youtube.com/@derHirtemusic)** · League of Legends and Wild Rift player (Master II) · Clash of Clans co-leader (Legend III) · padel, MTB and gym · always planning the next getaway.
+- ⚡ **Fun facts:** techno DJ and creator of the *WeekCast* podcast as **@derHirteMusic** · League of Legends and Wild Rift player (Master II) · Clash of Clans co-leader (Legend III) · padel, MTB and gym · always planning the next getaway.
 
 </details>
 
@@ -190,7 +189,7 @@ Updated daily with [Metrics](https://github.com/lowlighter/metrics). Public data
 - 💼 **Busco:** prácticas este curso en desarrollo de software, bases de datos o entornos tecnológicos.
 - 👯 **Me gustaría colaborar en:** proyectos de software, aplicaciones multiplataforma o iniciativas tecnológicas interesantes.
 - 💬 **Pregúntame sobre:** Java (JDBC, concurrencia, Swing), Python, SQL/MySQL, Unity, skills de Claude Code o mis repositorios de clase.
-- ⚡ **Cosas curiosas:** DJ de techno y creador del podcast *WeekCast* como **[@derHirteMusic](https://www.youtube.com/@derHirtemusic)** · jugador de League of Legends y Wild Rift (Master II) · colíder de Clash of Clans (Legend III) · pádel, bici de montaña y gimnasio · siempre planeando la próxima escapada.
+- ⚡ **Cosas curiosas:** DJ de techno y creador del podcast *WeekCast* como **@derHirteMusic** · jugador de League of Legends y Wild Rift (Master II) · colíder de Clash of Clans (Legend III) · pádel, bici de montaña y gimnasio · siempre planeando la próxima escapada.
 
 Las secciones de proyectos recientes, últimos commits y estadísticas se actualizan solas cada día.
 
