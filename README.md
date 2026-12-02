@@ -60,7 +60,7 @@
   - **[claude-code-skills](https://github.com/joseantoniopastorrivera-dev/claude-code-skills):** my own plugin marketplace of Claude Code skills.
   - **[Pokémon Isidra](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming/tree/main/pokemon-isidra):** a turn-based capture game set in my school, built with my classmates in C# (xUnit-tested core) and heading to Unity 6.
   - **My Final Degree Project (TFG):** a lost-and-found recovery system using QR codes linked to databases.
-- **I'm currently learning:** Data Access (files, JDBC), Services and Processes (Java threads, sockets), Interface Development (Swing with NetBeans), Multimedia and Mobile Programming (C#, Unity), Enterprise Management Systems (Odoo 17), Cybersecurity (Python, Docker) and Digitalization. Also AI pathways on Google Cloud Skills Boost.
+- **I'm currently learning:** Data Access (files, JDBC), Services and Processes (Java threads, sockets), Interface Development (Swing with NetBeans), Multimedia and Mobile Programming (C#, Unity), Business Management Systems (Odoo 17), Cybersecurity (Python, Docker) and Digitalization. Also AI pathways on Google Cloud Skills Boost.
 - **Open to work:** seeking internships this year in software development, databases or tech environments.
 - **I'm looking to collaborate on:** software projects, cross-platform apps or interesting tech initiatives.
 - **Ask me about:** Java (JDBC, concurrency, Swing), Python, SQL/MySQL, Unity, Claude Code skills or my class repositories.
