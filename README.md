@@ -13,7 +13,7 @@
 <tr>
 <td width="50%" valign="top">
 
-### 🚀 Recent projects
+### Recent projects
 
 > *Sorted by last push · updated daily*
 
@@ -31,7 +31,7 @@
 </td>
 <td width="50%" valign="top">
 
-### 📝 Latest commits
+### Latest commits
 
 > *What I shipped most recently*
 
@@ -53,37 +53,37 @@
 ---
 
 <details open>
-<summary><h2>👋 About me</h2></summary>
+<summary><h2>About me</h2></summary>
 
-- 🔭 **I'm currently working on:**
+- **I'm currently working on:**
   - **[Federico (diabetes-tracker-app)](https://github.com/joseantoniopastorrivera-dev/diabetes-tracker-app):** an intelligent multimodal Telegram assistant built with the Google Gemini API, SQLite and Python for daily clinical and nutritional tracking.
   - **[claude-code-skills](https://github.com/joseantoniopastorrivera-dev/claude-code-skills):** my own plugin marketplace of Claude Code skills.
   - **A Pokémon-style video game in Unity 6 and C#:** a class project at an early stage, built on the groundwork in [my PMDM repository](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming).
   - **My Final Degree Project (TFG):** a lost-and-found recovery system using QR codes linked to databases.
-- 🌱 **I'm currently learning:** Data Access (files, JDBC), Services and Processes (Java threads, sockets), Interface Development (Swing with NetBeans), Multimedia and Mobile Programming (C#, Unity), Enterprise Management Systems (Odoo 17), Cybersecurity (Python, Docker) and Digitalization. Also AI pathways on Google Cloud Skills Boost.
-- 💼 **Open to work:** seeking internships this year in software development, databases or tech environments.
-- 👯 **I'm looking to collaborate on:** software projects, cross-platform apps or interesting tech initiatives.
-- 💬 **Ask me about:** Java (JDBC, concurrency, Swing), Python, SQL/MySQL, Unity, Claude Code skills or my class repositories.
-- ⚡ **Fun facts:** techno DJ and creator of the *WeekCast* podcast as **@derHirteMusic** · League of Legends and Wild Rift player (Master II) · Clash of Clans co-leader (Legend III) · padel, MTB and gym · always planning the next getaway.
+- **I'm currently learning:** Data Access (files, JDBC), Services and Processes (Java threads, sockets), Interface Development (Swing with NetBeans), Multimedia and Mobile Programming (C#, Unity), Enterprise Management Systems (Odoo 17), Cybersecurity (Python, Docker) and Digitalization. Also AI pathways on Google Cloud Skills Boost.
+- **Open to work:** seeking internships this year in software development, databases or tech environments.
+- **I'm looking to collaborate on:** software projects, cross-platform apps or interesting tech initiatives.
+- **Ask me about:** Java (JDBC, concurrency, Swing), Python, SQL/MySQL, Unity, Claude Code skills or my class repositories.
+- **Fun facts:** techno DJ and creator of the *WeekCast* podcast as **@derHirteMusic** · League of Legends and Wild Rift player (Master II) · Clash of Clans co-leader (Legend III) · padel, MTB and gym · always planning the next getaway.
 
 </details>
 
 <details open>
-<summary><h2>📌 Featured projects</h2></summary>
+<summary><h2>Featured projects</h2></summary>
 
 | Project | What it is | Stack |
 |---|---|---|
-| 🩺 [diabetes-tracker-app](https://github.com/joseantoniopastorrivera-dev/diabetes-tracker-app) | Telegram bot that logs diabetes data from text, voice notes and sensor screenshots with AI | Python, Gemini API, SQLite, pytest |
-| 🧩 [claude-code-skills](https://github.com/joseantoniopastorrivera-dev/claude-code-skills) | Plugin marketplace with my own Claude Code skills | Markdown, Python |
-| 🎧 [derHirte-project](https://github.com/joseantoniopastorrivera-dev/derHirte-project) | Website of my derHirte brand and WeekCast podcast | HTML, CSS, JavaScript |
-| 🔀 [github-workflow-lab](https://github.com/joseantoniopastorrivera-dev/github-workflow-lab) | Lab to practice branches, issues, pull requests and CI | Git, gh, GitHub Actions |
-| 📦 [data-access](https://github.com/joseantoniopastorrivera-dev/data-access) | DataStock: stock management with files, JDBC and reusable components | Java, Maven, JUnit 5, MySQL |
-| 🚗 [odoo-driving-school](https://github.com/joseantoniopastorrivera-dev/odoo-driving-school) | Driving school management module for Odoo 17 | Odoo 17, Python |
+| [diabetes-tracker-app](https://github.com/joseantoniopastorrivera-dev/diabetes-tracker-app) | Telegram bot that logs diabetes data from text, voice notes and sensor screenshots with AI | Python, Gemini API, SQLite, pytest |
+| [claude-code-skills](https://github.com/joseantoniopastorrivera-dev/claude-code-skills) | Plugin marketplace with my own Claude Code skills | Markdown, Python |
+| [derHirte-project](https://github.com/joseantoniopastorrivera-dev/derHirte-project) | Website of my derHirte brand and WeekCast podcast | HTML, CSS, JavaScript |
+| [github-workflow-lab](https://github.com/joseantoniopastorrivera-dev/github-workflow-lab) | Lab to practice branches, issues, pull requests and CI | Git, gh, GitHub Actions |
+| [data-access](https://github.com/joseantoniopastorrivera-dev/data-access) | DataStock: stock management with files, JDBC and reusable components | Java, Maven, JUnit 5, MySQL |
+| [odoo-driving-school](https://github.com/joseantoniopastorrivera-dev/odoo-driving-school) | Driving school management module for Odoo 17 | Odoo 17, Python |
 
 </details>
 
 <details>
-<summary><h2>🎓 DAM coursework</h2></summary>
+<summary><h2>DAM coursework</h2></summary>
 
 | Year | Repositories |
 |---|---|
@@ -93,7 +93,7 @@
 </details>
 
 <details>
-<summary><h2>🛠️ Tech stack & tools</h2></summary>
+<summary><h2>Tech stack & tools</h2></summary>
 
 **Languages**
 <p align="left">
@@ -145,7 +145,7 @@
 ---
 
 <details open>
-<summary><h2>📊 Stats</h2></summary>
+<summary><h2>Stats</h2></summary>
 
 <a href="https://github.com/joseantoniopastorrivera-dev">
   <img width="49%" src="metrics/header.svg" alt="GitHub profile overview" />
@@ -176,7 +176,7 @@ Updated daily with [Metrics](https://github.com/lowlighter/metrics). Public data
 ---
 
 <details>
-<summary><h2>🇪🇸 Versión en español</h2></summary>
+<summary><h2>Versión en español</h2></summary>
 
 ¡Hola! Soy **José Antonio Pastor Rivera**, estudiante de 2º de Desarrollo de Aplicaciones Multiplataforma (DAM) en el *IES Isidra de Guzmán* (Alcalá de Henares, Madrid). Me apasionan el desarrollo de software y la IA, y publico aquí casi a diario mis prácticas, mis skills de Claude Code y mis proyectos personales.
 
