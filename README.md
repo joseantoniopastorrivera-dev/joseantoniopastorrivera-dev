@@ -18,14 +18,14 @@
 > *Sorted by last push · updated daily*
 
 <!-- projects starts -->
-* [github-workflow-lab](https://github.com/joseantoniopastorrivera-dev/github-workflow-lab) - Lab to practice branches, issues, pull requests, merges and CI with git and gh · 2026-12-01
-* [digitalization-of-productive-sectors](https://github.com/joseantoniopastorrivera-dev/digitalization-of-productive-sectors) - Digital transformation coursework: IT/OT environments, enabling technologies and cloud… · 2026-12-01
-* [data-access](https://github.com/joseantoniopastorrivera-dev/data-access) - Data access coursework: file handling, JDBC and persistence projects in Java for 2nd year… · `Java` · 2026-12-01
-* [business-management-systems](https://github.com/joseantoniopastorrivera-dev/business-management-systems) - ERP coursework with Odoo 17: installation, configuration, modules and custom development… · `JavaScript` · 2026-12-01
-* [sustainability-in-productive-systems](https://github.com/joseantoniopastorrivera-dev/sustainability-in-productive-systems) - Applied sustainability coursework: eco-efficiency, circular economy and environmental… · 2026-12-01
-* [services-and-processes-programming](https://github.com/joseantoniopastorrivera-dev/services-and-processes-programming) - Multithreading, concurrent processes, network sockets and secure services coursework for… · `Java` · 2026-12-01
-* [python-programming](https://github.com/joseantoniopastorrivera-dev/python-programming) - Python programming coursework: exercises, collections, OOP and SQLite databases for 1st… · `Python` · 2026-12-01
-* [professional-english](https://github.com/joseantoniopastorrivera-dev/professional-english) - Technical English coursework: reading, grammar, vocabulary and professional communication… · 2026-12-01
+* [multimedia-and-mobile-programming](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming) - C# programming, Unity game engine and multimedia development coursework for 2nd year of… · `C#` · 2026-12-02
+* [sustainability-in-productive-systems](https://github.com/joseantoniopastorrivera-dev/sustainability-in-productive-systems) - Applied sustainability coursework: eco-efficiency, circular economy and environmental… · 2026-12-02
+* [services-and-processes-programming](https://github.com/joseantoniopastorrivera-dev/services-and-processes-programming) - Multithreading, concurrent processes, network sockets and secure services coursework for… · `Java` · 2026-12-02
+* [python-programming](https://github.com/joseantoniopastorrivera-dev/python-programming) - Python programming coursework: exercises, collections, OOP and SQLite databases for 1st… · `Python` · 2026-12-02
+* [professional-english](https://github.com/joseantoniopastorrivera-dev/professional-english) - Technical English coursework: reading, grammar, vocabulary and professional communication… · 2026-12-02
+* [personal-employability-pathway-ii](https://github.com/joseantoniopastorrivera-dev/personal-employability-pathway-ii) - Entrepreneurship project (Diabetes Tracker App business plan) and job search coursework… · 2026-12-02
+* [personal-employability-pathway-i](https://github.com/joseantoniopastorrivera-dev/personal-employability-pathway-i) - Labor law, occupational risk prevention, career planning and CVs coursework for 1st year… · 2026-12-02
+* [mysql-databases](https://github.com/joseantoniopastorrivera-dev/mysql-databases) - Database design, SQL programming and administration coursework for 1st year of DAM · 2026-12-02
 <!-- projects ends -->
 
 </td>
@@ -36,14 +36,14 @@
 > *What I shipped most recently*
 
 <!-- commits starts -->
-* [Merge #9: restyle the README after addyosmani/agent-skills](https://github.com/joseantoniopastorrivera-dev/github-workflow-lab/commit/c608ea5315a13858f54dfda8db74d5a1433e1fcd) in **github-workflow-lab** · 2026-12-01
-* [docs(readme): restyle the README after addyosmani/agent-skills](https://github.com/joseantoniopastorrivera-dev/github-workflow-lab/commit/f555d98cce93ef023dae279aa35529970c6d4dac) in **github-workflow-lab** · 2026-12-01
-* [docs(readme): add an SVG header image](https://github.com/joseantoniopastorrivera-dev/github-workflow-lab/commit/1b35010c473bed72460420db650968933591dae6) in **github-workflow-lab** · 2026-12-01
-* [Merge pull request #4 from joseantoniopastorrivera-dev/docs-no-auto-merge](https://github.com/joseantoniopastorrivera-dev/digitalization-of-productive-sectors/commit/4e65eaa8185909e6b82cdc330c4fe437ef3a3ede) in **digitalization-of-productive-sectors** · 2026-12-01
-* [docs(claude): forbid gh pr merge --auto, wait for every check first](https://github.com/joseantoniopastorrivera-dev/digitalization-of-productive-sectors/commit/3e097ebe63aa253be3d8d7c09ec5255cde8096eb) in **digitalization-of-productive-sectors** · 2026-12-01
-* [Merge pull request #6 from joseantoniopastorrivera-dev/docs-no-auto-merge](https://github.com/joseantoniopastorrivera-dev/data-access/commit/520187775a166499812da68c234ddd837b17341b) in **data-access** · 2026-12-01
-* [docs(claude): forbid gh pr merge --auto, wait for every check first](https://github.com/joseantoniopastorrivera-dev/data-access/commit/998591d48949b41e38ce74494b94fc2ec98b596b) in **data-access** · 2026-12-01
-* [Merge pull request #6 from joseantoniopastorrivera-dev/docs-no-auto-merge](https://github.com/joseantoniopastorrivera-dev/business-management-systems/commit/22a2a50ad1226e1de99478efcf3f03b2ab6da3be) in **business-management-systems** · 2026-12-01
+* [Merge #12: rename the capture game and leave its design to the group](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming/commit/110d832aa7be6e2a208d65349cd73b843b523db1) in **multimedia-and-mobile-programming** · 2026-12-02
+* [docs(readme): add pokemon-isidra to the repository layout](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming/commit/4b24ba5a8235c55059753529db7ecee48250053b) in **multimedia-and-mobile-programming** · 2026-12-02
+* [docs(claude): describe the pokemon-isidra folder](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming/commit/dd6e4b5ec730a38f0a22404300883e867779dbdd) in **multimedia-and-mobile-programming** · 2026-12-02
+* [Merge #10: lint the README and GitHub templates](https://github.com/joseantoniopastorrivera-dev/sustainability-in-productive-systems/commit/ac779eb28fb1b2dc7c89e40679bfccfda0bb24c7) in **sustainability-in-productive-systems** · 2026-12-02
+* [Merge #12: lint the README and GitHub templates](https://github.com/joseantoniopastorrivera-dev/services-and-processes-programming/commit/871d67fa394c9da0662f9f6c35c52a9793654697) in **services-and-processes-programming** · 2026-12-02
+* [Merge #10: lint the README and GitHub templates](https://github.com/joseantoniopastorrivera-dev/python-programming/commit/2376c52748d7520a477f582f0dad4eba1f4e76c9) in **python-programming** · 2026-12-02
+* [Merge #10: lint the README and GitHub templates](https://github.com/joseantoniopastorrivera-dev/professional-english/commit/172f68c10558750cd0a6070a75c3777731f35f94) in **professional-english** · 2026-12-02
+* [ci(markdownlint): lint the README and GitHub templates on every pull request](https://github.com/joseantoniopastorrivera-dev/sustainability-in-productive-systems/commit/7c68cebf965114faa12749798828f64acd2c218c) in **sustainability-in-productive-systems** · 2026-12-02
 <!-- commits ends -->
 
 </td>
