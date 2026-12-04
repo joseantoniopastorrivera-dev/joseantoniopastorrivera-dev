@@ -18,14 +18,14 @@
 > *Sorted by last push · updated daily*
 
 <!-- projects starts -->
-* [multimedia-and-mobile-programming](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming) - C# programming, Unity game engine and multimedia development coursework for 2nd year of… · `C#` · 2026-12-02
+* [multimedia-and-mobile-programming](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming) - C# programming, Unity game engine and multimedia development coursework for 2nd year of… · `C#` · 2026-12-03
+* [java-programming](https://github.com/joseantoniopastorrivera-dev/java-programming) - Java programming coursework, exercises and projects for 1st year of DAM · `Java` · 2026-12-03
+* [python-programming](https://github.com/joseantoniopastorrivera-dev/python-programming) - Python programming coursework: exercises, collections, OOP and SQLite databases for 1st… · `Python` · 2026-12-03
+* [services-and-processes-programming](https://github.com/joseantoniopastorrivera-dev/services-and-processes-programming) - Multithreading, concurrent processes, network sockets and secure services coursework for… · `Java` · 2026-12-03
+* [markup-languages](https://github.com/joseantoniopastorrivera-dev/markup-languages) - Markup languages coursework: HTML5, CSS3, XML, XSD, DTD, XSLT and XQuery for 1st year of… · `HTML` · 2026-12-03
+* [digitalization-of-productive-sectors](https://github.com/joseantoniopastorrivera-dev/digitalization-of-productive-sectors) - Digital transformation coursework: IT/OT environments, enabling technologies and cloud… · 2026-12-03
 * [sustainability-in-productive-systems](https://github.com/joseantoniopastorrivera-dev/sustainability-in-productive-systems) - Applied sustainability coursework: eco-efficiency, circular economy and environmental… · 2026-12-02
-* [services-and-processes-programming](https://github.com/joseantoniopastorrivera-dev/services-and-processes-programming) - Multithreading, concurrent processes, network sockets and secure services coursework for… · `Java` · 2026-12-02
-* [python-programming](https://github.com/joseantoniopastorrivera-dev/python-programming) - Python programming coursework: exercises, collections, OOP and SQLite databases for 1st… · `Python` · 2026-12-02
 * [professional-english](https://github.com/joseantoniopastorrivera-dev/professional-english) - Technical English coursework: reading, grammar, vocabulary and professional communication… · 2026-12-02
-* [personal-employability-pathway-ii](https://github.com/joseantoniopastorrivera-dev/personal-employability-pathway-ii) - Entrepreneurship project (Diabetes Tracker App business plan) and job search coursework… · 2026-12-02
-* [personal-employability-pathway-i](https://github.com/joseantoniopastorrivera-dev/personal-employability-pathway-i) - Labor law, occupational risk prevention, career planning and CVs coursework for 1st year… · 2026-12-02
-* [mysql-databases](https://github.com/joseantoniopastorrivera-dev/mysql-databases) - Database design, SQL programming and administration coursework for 1st year of DAM · 2026-12-02
 <!-- projects ends -->
 
 </td>
@@ -36,14 +36,14 @@
 > *What I shipped most recently*
 
 <!-- commits starts -->
-* [Merge #12: rename the capture game and leave its design to the group](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming/commit/110d832aa7be6e2a208d65349cd73b843b523db1) in **multimedia-and-mobile-programming** · 2026-12-02
-* [docs(readme): add pokemon-isidra to the repository layout](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming/commit/4b24ba5a8235c55059753529db7ecee48250053b) in **multimedia-and-mobile-programming** · 2026-12-02
-* [docs(claude): describe the pokemon-isidra folder](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming/commit/dd6e4b5ec730a38f0a22404300883e867779dbdd) in **multimedia-and-mobile-programming** · 2026-12-02
-* [Merge #10: lint the README and GitHub templates](https://github.com/joseantoniopastorrivera-dev/sustainability-in-productive-systems/commit/ac779eb28fb1b2dc7c89e40679bfccfda0bb24c7) in **sustainability-in-productive-systems** · 2026-12-02
-* [Merge #12: lint the README and GitHub templates](https://github.com/joseantoniopastorrivera-dev/services-and-processes-programming/commit/871d67fa394c9da0662f9f6c35c52a9793654697) in **services-and-processes-programming** · 2026-12-02
-* [Merge #10: lint the README and GitHub templates](https://github.com/joseantoniopastorrivera-dev/python-programming/commit/2376c52748d7520a477f582f0dad4eba1f4e76c9) in **python-programming** · 2026-12-02
-* [Merge #10: lint the README and GitHub templates](https://github.com/joseantoniopastorrivera-dev/professional-english/commit/172f68c10558750cd0a6070a75c3777731f35f94) in **professional-english** · 2026-12-02
-* [ci(markdownlint): lint the README and GitHub templates on every pull request](https://github.com/joseantoniopastorrivera-dev/sustainability-in-productive-systems/commit/7c68cebf965114faa12749798828f64acd2c218c) in **sustainability-in-productive-systems** · 2026-12-02
+* [Merge #17: stabilize async timing checks and reject unknown exercises](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming/commit/ffc4cd9adabc846a29d10bf9d7511e995903fded) in **multimedia-and-mobile-programming** · 2026-12-03
+* [Merge #23: fix four exercise bugs and run standalone programs in ci](https://github.com/joseantoniopastorrivera-dev/java-programming/commit/e674966737cc9faacf26b2c661b77ddddeb8638a) in **java-programming** · 2026-12-03
+* [Merge #18: fix grade, parking and bank transfer bugs](https://github.com/joseantoniopastorrivera-dev/python-programming/commit/9eeed655747e22f1e14fe214fb577debbcfac126) in **python-programming** · 2026-12-03
+* [fix(transicion-java-csharp): fail on an unknown exercise argument](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming/commit/78e663e8dbc0da0ef796fded6b75c5c50ec215f7) in **multimedia-and-mobile-programming** · 2026-12-03
+* [fix(transicion-java-csharp): widen the timing margins in the async exercise](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming/commit/988456525f0b03c391e08e6d719612d53b87f979) in **multimedia-and-mobile-programming** · 2026-12-03
+* [ci(scripts): run the standalone UT02-UT03 programs](https://github.com/joseantoniopastorrivera-dev/java-programming/commit/ac15698da2968946a47b224390273f499dba7be0) in **java-programming** · 2026-12-03
+* [fix(ut02-ut03): drop stray spaces around untranslatable signs in Morse](https://github.com/joseantoniopastorrivera-dev/java-programming/commit/16132bc09f08dee2bc0ea2858042f086b0d948ad) in **java-programming** · 2026-12-03
+* [fix(ut06): reject transfers to unknown destination accounts](https://github.com/joseantoniopastorrivera-dev/python-programming/commit/4490accb3f802540ce865f70482325f9c160f453) in **python-programming** · 2026-12-03
 <!-- commits ends -->
 
 </td>
