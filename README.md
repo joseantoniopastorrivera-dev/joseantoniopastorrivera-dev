@@ -18,14 +18,14 @@
 > *Sorted by last push · updated daily*
 
 <!-- projects starts -->
-* [multimedia-and-mobile-programming](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming) - C# programming, Unity game engine and multimedia development coursework for 2nd year of… · `C#` · 2026-12-03
-* [java-programming](https://github.com/joseantoniopastorrivera-dev/java-programming) - Java programming coursework, exercises and projects for 1st year of DAM · `Java` · 2026-12-03
-* [python-programming](https://github.com/joseantoniopastorrivera-dev/python-programming) - Python programming coursework: exercises, collections, OOP and SQLite databases for 1st… · `Python` · 2026-12-03
-* [services-and-processes-programming](https://github.com/joseantoniopastorrivera-dev/services-and-processes-programming) - Multithreading, concurrent processes, network sockets and secure services coursework for… · `Java` · 2026-12-03
-* [markup-languages](https://github.com/joseantoniopastorrivera-dev/markup-languages) - Markup languages coursework: HTML5, CSS3, XML, XSD, DTD, XSLT and XQuery for 1st year of… · `HTML` · 2026-12-03
-* [digitalization-of-productive-sectors](https://github.com/joseantoniopastorrivera-dev/digitalization-of-productive-sectors) - Digital transformation coursework: IT/OT environments, enabling technologies and cloud… · 2026-12-03
-* [sustainability-in-productive-systems](https://github.com/joseantoniopastorrivera-dev/sustainability-in-productive-systems) - Applied sustainability coursework: eco-efficiency, circular economy and environmental… · 2026-12-02
-* [professional-english](https://github.com/joseantoniopastorrivera-dev/professional-english) - Technical English coursework: reading, grammar, vocabulary and professional communication… · 2026-12-02
+* [java-programming](https://github.com/joseantoniopastorrivera-dev/java-programming) - Java programming coursework, exercises and projects for 1st year of DAM · `Java` · 2026-12-05
+* [development-environments](https://github.com/joseantoniopastorrivera-dev/development-environments) - Development environments coursework: IDEs, version control, testing and UML for 1st year… · `HTML` · 2026-12-05
+* [mysql-databases](https://github.com/joseantoniopastorrivera-dev/mysql-databases) - Database design, SQL programming and administration coursework for 1st year of DAM · 2026-12-05
+* [python-programming](https://github.com/joseantoniopastorrivera-dev/python-programming) - Python programming coursework: exercises, collections, OOP and SQLite databases for 1st… · `Python` · 2026-12-05
+* [markup-languages](https://github.com/joseantoniopastorrivera-dev/markup-languages) - Markup languages coursework: HTML5, CSS3, XML, XSD, DTD, XSLT and XQuery for 1st year of… · `HTML` · 2026-12-05
+* [computer-systems](https://github.com/joseantoniopastorrivera-dev/computer-systems) - Operating systems, hardware, networks and system administration coursework for 1st year… · `HTML` · 2026-12-05
+* [personal-employability-pathway-i](https://github.com/joseantoniopastorrivera-dev/personal-employability-pathway-i) - Labor law, occupational risk prevention, career planning and CVs coursework for 1st year… · 2026-12-05
+* [services-and-processes-programming](https://github.com/joseantoniopastorrivera-dev/services-and-processes-programming) - Multithreading, concurrent processes, network sockets and secure services coursework for… · `Java` · 2026-12-04
 <!-- projects ends -->
 
 </td>
@@ -36,14 +36,14 @@
 > *What I shipped most recently*
 
 <!-- commits starts -->
-* [Merge #17: stabilize async timing checks and reject unknown exercises](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming/commit/ffc4cd9adabc846a29d10bf9d7511e995903fded) in **multimedia-and-mobile-programming** · 2026-12-03
-* [Merge #23: fix four exercise bugs and run standalone programs in ci](https://github.com/joseantoniopastorrivera-dev/java-programming/commit/e674966737cc9faacf26b2c661b77ddddeb8638a) in **java-programming** · 2026-12-03
-* [Merge #18: fix grade, parking and bank transfer bugs](https://github.com/joseantoniopastorrivera-dev/python-programming/commit/9eeed655747e22f1e14fe214fb577debbcfac126) in **python-programming** · 2026-12-03
-* [fix(transicion-java-csharp): fail on an unknown exercise argument](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming/commit/78e663e8dbc0da0ef796fded6b75c5c50ec215f7) in **multimedia-and-mobile-programming** · 2026-12-03
-* [fix(transicion-java-csharp): widen the timing margins in the async exercise](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming/commit/988456525f0b03c391e08e6d719612d53b87f979) in **multimedia-and-mobile-programming** · 2026-12-03
-* [ci(scripts): run the standalone UT02-UT03 programs](https://github.com/joseantoniopastorrivera-dev/java-programming/commit/ac15698da2968946a47b224390273f499dba7be0) in **java-programming** · 2026-12-03
-* [fix(ut02-ut03): drop stray spaces around untranslatable signs in Morse](https://github.com/joseantoniopastorrivera-dev/java-programming/commit/16132bc09f08dee2bc0ea2858042f086b0d948ad) in **java-programming** · 2026-12-03
-* [fix(ut06): reject transfers to unknown destination accounts](https://github.com/joseantoniopastorrivera-dev/python-programming/commit/4490accb3f802540ce865f70482325f9c160f453) in **python-programming** · 2026-12-03
+* [Merge #31: fix markdownlint errors and lint every markdown file](https://github.com/joseantoniopastorrivera-dev/java-programming/commit/ba0d68368678b401a18862b06f3f8c1f62ec40a4) in **java-programming** · 2026-12-05
+* [ci(markdownlint): lint every Markdown file](https://github.com/joseantoniopastorrivera-dev/java-programming/commit/b67b94e86d4194b7f2320058a770b69c127f715b) in **java-programming** · 2026-12-05
+* [docs(ut11-simulacros-de-examen): fix markdownlint errors in…](https://github.com/joseantoniopastorrivera-dev/java-programming/commit/431ca9bb34b164f75077690776fcc5718af5424c) in **java-programming** · 2026-12-05
+* [Merge #13: fix markdownlint errors and lint every markdown file](https://github.com/joseantoniopastorrivera-dev/development-environments/commit/7c81d3935aa319ae0d9d79eba041e3a66acc15ee) in **development-environments** · 2026-12-05
+* [ci(markdownlint): lint every Markdown file](https://github.com/joseantoniopastorrivera-dev/development-environments/commit/206b86f8773f7b83365d8843d718136a3adfb61e) in **development-environments** · 2026-12-05
+* [docs(claude): fix markdownlint errors in CLAUDE.md](https://github.com/joseantoniopastorrivera-dev/development-environments/commit/67068c80b5cec1481d8a8695b5bf12d2e2520a75) in **development-environments** · 2026-12-05
+* [Merge #13: fix markdownlint errors and lint every markdown file](https://github.com/joseantoniopastorrivera-dev/mysql-databases/commit/3865e3ae33b1bad5c11454e9b4f6394cc0d50d2f) in **mysql-databases** · 2026-12-05
+* [ci(markdownlint): lint every Markdown file](https://github.com/joseantoniopastorrivera-dev/mysql-databases/commit/9c39da0770e09fcbe55776720f16572ff6b7f80c) in **mysql-databases** · 2026-12-05
 <!-- commits ends -->
 
 </td>
