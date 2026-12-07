@@ -18,14 +18,14 @@
 > *Sorted by last push · updated daily*
 
 <!-- projects starts -->
-* [java-programming](https://github.com/joseantoniopastorrivera-dev/java-programming) - Java programming coursework, exercises and projects for 1st year of DAM · `Java` · 2026-12-05
-* [development-environments](https://github.com/joseantoniopastorrivera-dev/development-environments) - Development environments coursework: IDEs, version control, testing and UML for 1st year… · `HTML` · 2026-12-05
-* [mysql-databases](https://github.com/joseantoniopastorrivera-dev/mysql-databases) - Database design, SQL programming and administration coursework for 1st year of DAM · 2026-12-05
-* [python-programming](https://github.com/joseantoniopastorrivera-dev/python-programming) - Python programming coursework: exercises, collections, OOP and SQLite databases for 1st… · `Python` · 2026-12-05
-* [markup-languages](https://github.com/joseantoniopastorrivera-dev/markup-languages) - Markup languages coursework: HTML5, CSS3, XML, XSD, DTD, XSLT and XQuery for 1st year of… · `HTML` · 2026-12-05
-* [computer-systems](https://github.com/joseantoniopastorrivera-dev/computer-systems) - Operating systems, hardware, networks and system administration coursework for 1st year… · `HTML` · 2026-12-05
-* [personal-employability-pathway-i](https://github.com/joseantoniopastorrivera-dev/personal-employability-pathway-i) - Labor law, occupational risk prevention, career planning and CVs coursework for 1st year… · 2026-12-05
-* [services-and-processes-programming](https://github.com/joseantoniopastorrivera-dev/services-and-processes-programming) - Multithreading, concurrent processes, network sockets and secure services coursework for… · `Java` · 2026-12-04
+* [github-workflow-lab](https://github.com/joseantoniopastorrivera-dev/github-workflow-lab) - Lab to practice branches, issues, pull requests, merges and CI with git and gh · `Python` · 2026-12-07
+* [sustainability-in-productive-systems](https://github.com/joseantoniopastorrivera-dev/sustainability-in-productive-systems) - Applied sustainability coursework: eco-efficiency, circular economy and environmental… · 2026-12-07
+* [services-and-processes-programming](https://github.com/joseantoniopastorrivera-dev/services-and-processes-programming) - Multithreading, concurrent processes, network sockets and secure services coursework for… · `Java` · 2026-12-07
+* [python-programming](https://github.com/joseantoniopastorrivera-dev/python-programming) - Python programming coursework: exercises, collections, OOP and SQLite databases for 1st… · `Python` · 2026-12-07
+* [professional-english](https://github.com/joseantoniopastorrivera-dev/professional-english) - Technical English coursework: reading, grammar, vocabulary and professional communication… · 2026-12-07
+* [personal-employability-pathway-ii](https://github.com/joseantoniopastorrivera-dev/personal-employability-pathway-ii) - Entrepreneurship project (Diabetes Tracker App business plan) and job search coursework… · 2026-12-07
+* [personal-employability-pathway-i](https://github.com/joseantoniopastorrivera-dev/personal-employability-pathway-i) - Labor law, occupational risk prevention, career planning and CVs coursework for 1st year… · 2026-12-07
+* [mysql-databases](https://github.com/joseantoniopastorrivera-dev/mysql-databases) - Database design, SQL programming and administration coursework for 1st year of DAM · 2026-12-07
 <!-- projects ends -->
 
 </td>
@@ -36,14 +36,14 @@
 > *What I shipped most recently*
 
 <!-- commits starts -->
-* [Merge #31: fix markdownlint errors and lint every markdown file](https://github.com/joseantoniopastorrivera-dev/java-programming/commit/ba0d68368678b401a18862b06f3f8c1f62ec40a4) in **java-programming** · 2026-12-05
-* [ci(markdownlint): lint every Markdown file](https://github.com/joseantoniopastorrivera-dev/java-programming/commit/b67b94e86d4194b7f2320058a770b69c127f715b) in **java-programming** · 2026-12-05
-* [docs(ut11-simulacros-de-examen): fix markdownlint errors in…](https://github.com/joseantoniopastorrivera-dev/java-programming/commit/431ca9bb34b164f75077690776fcc5718af5424c) in **java-programming** · 2026-12-05
-* [Merge #13: fix markdownlint errors and lint every markdown file](https://github.com/joseantoniopastorrivera-dev/development-environments/commit/7c81d3935aa319ae0d9d79eba041e3a66acc15ee) in **development-environments** · 2026-12-05
-* [ci(markdownlint): lint every Markdown file](https://github.com/joseantoniopastorrivera-dev/development-environments/commit/206b86f8773f7b83365d8843d718136a3adfb61e) in **development-environments** · 2026-12-05
-* [docs(claude): fix markdownlint errors in CLAUDE.md](https://github.com/joseantoniopastorrivera-dev/development-environments/commit/67068c80b5cec1481d8a8695b5bf12d2e2520a75) in **development-environments** · 2026-12-05
-* [Merge #13: fix markdownlint errors and lint every markdown file](https://github.com/joseantoniopastorrivera-dev/mysql-databases/commit/3865e3ae33b1bad5c11454e9b4f6394cc0d50d2f) in **mysql-databases** · 2026-12-05
-* [ci(markdownlint): lint every Markdown file](https://github.com/joseantoniopastorrivera-dev/mysql-databases/commit/9c39da0770e09fcbe55776720f16572ff6b7f80c) in **mysql-databases** · 2026-12-05
+* [Merge #22: require posting reviews on the pr for review_stats](https://github.com/joseantoniopastorrivera-dev/github-workflow-lab/commit/9625871cb2b4203a3286366f7a696b21df0fcaec) in **github-workflow-lab** · 2026-12-07
+* [docs(claude): require posting reviews on the PR for review_stats](https://github.com/joseantoniopastorrivera-dev/github-workflow-lab/commit/4ae24f8c38f7788115f21aae1a8a72c4cb681e56) in **github-workflow-lab** · 2026-12-07
+* [Merge #21: add code review statistics script](https://github.com/joseantoniopastorrivera-dev/github-workflow-lab/commit/599e82f16fd0f12f1f7130882376812c30bfb669) in **github-workflow-lab** · 2026-12-07
+* [Merge #13: require posting reviews on the pr for review_stats](https://github.com/joseantoniopastorrivera-dev/sustainability-in-productive-systems/commit/0a3bf2ab474f3234b4bd764c875edde2105fc915) in **sustainability-in-productive-systems** · 2026-12-07
+* [Merge #18: require posting reviews on the pr for review_stats](https://github.com/joseantoniopastorrivera-dev/services-and-processes-programming/commit/8fe52e0de010709a52cdb13e405277b687891221) in **services-and-processes-programming** · 2026-12-07
+* [Merge #22: require posting reviews on the pr for review_stats](https://github.com/joseantoniopastorrivera-dev/python-programming/commit/e49ea0c9ae10965faceaaeea6f33879d10ac26d2) in **python-programming** · 2026-12-07
+* [Merge #13: require posting reviews on the pr for review_stats](https://github.com/joseantoniopastorrivera-dev/professional-english/commit/ab21409058e6432f1c6ea570a02d170c00b73372) in **professional-english** · 2026-12-07
+* [docs(claude): require posting reviews on the PR for review_stats](https://github.com/joseantoniopastorrivera-dev/sustainability-in-productive-systems/commit/75fb6adc287a6ee899e14ac3eb6dd9ed2be5475d) in **sustainability-in-productive-systems** · 2026-12-07
 <!-- commits ends -->
 
 </td>
