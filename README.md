@@ -18,6 +18,7 @@
 > *Sorted by last push · updated daily*
 
 <!-- projects starts -->
+* [multimedia-and-mobile-programming](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming) - C# programming, Unity game engine and multimedia development coursework for 2nd year of… · `C#` · 2026-12-08
 * [github-workflow-lab](https://github.com/joseantoniopastorrivera-dev/github-workflow-lab) - Lab to practice branches, issues, pull requests, merges and CI with git and gh · `Python` · 2026-12-07
 * [sustainability-in-productive-systems](https://github.com/joseantoniopastorrivera-dev/sustainability-in-productive-systems) - Applied sustainability coursework: eco-efficiency, circular economy and environmental… · 2026-12-07
 * [services-and-processes-programming](https://github.com/joseantoniopastorrivera-dev/services-and-processes-programming) - Multithreading, concurrent processes, network sockets and secure services coursework for… · `Java` · 2026-12-07
@@ -25,7 +26,6 @@
 * [professional-english](https://github.com/joseantoniopastorrivera-dev/professional-english) - Technical English coursework: reading, grammar, vocabulary and professional communication… · 2026-12-07
 * [personal-employability-pathway-ii](https://github.com/joseantoniopastorrivera-dev/personal-employability-pathway-ii) - Entrepreneurship project (Diabetes Tracker App business plan) and job search coursework… · 2026-12-07
 * [personal-employability-pathway-i](https://github.com/joseantoniopastorrivera-dev/personal-employability-pathway-i) - Labor law, occupational risk prevention, career planning and CVs coursework for 1st year… · 2026-12-07
-* [mysql-databases](https://github.com/joseantoniopastorrivera-dev/mysql-databases) - Database design, SQL programming and administration coursework for 1st year of DAM · 2026-12-07
 <!-- projects ends -->
 
 </td>
@@ -36,14 +36,14 @@
 > *What I shipped most recently*
 
 <!-- commits starts -->
+* [Merge #26: add advanced oop exercises](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming/commit/d61ceebddb1fbae0cd3ca2b47f63d85990ef219e) in **multimedia-and-mobile-programming** · 2026-12-08
+* [ci(workflows): run the advanced OOP project in CI](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming/commit/5b99da3da0cec1f885289dd9ff80e40b6701929d) in **multimedia-and-mobile-programming** · 2026-12-08
+* [docs(transicion-java-csharp): describe the advanced OOP project](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming/commit/c8c76dbf000de44d0adb6320739db52f422d4ad5) in **multimedia-and-mobile-programming** · 2026-12-08
 * [Merge #22: require posting reviews on the pr for review_stats](https://github.com/joseantoniopastorrivera-dev/github-workflow-lab/commit/9625871cb2b4203a3286366f7a696b21df0fcaec) in **github-workflow-lab** · 2026-12-07
 * [docs(claude): require posting reviews on the PR for review_stats](https://github.com/joseantoniopastorrivera-dev/github-workflow-lab/commit/4ae24f8c38f7788115f21aae1a8a72c4cb681e56) in **github-workflow-lab** · 2026-12-07
 * [Merge #21: add code review statistics script](https://github.com/joseantoniopastorrivera-dev/github-workflow-lab/commit/599e82f16fd0f12f1f7130882376812c30bfb669) in **github-workflow-lab** · 2026-12-07
 * [Merge #13: require posting reviews on the pr for review_stats](https://github.com/joseantoniopastorrivera-dev/sustainability-in-productive-systems/commit/0a3bf2ab474f3234b4bd764c875edde2105fc915) in **sustainability-in-productive-systems** · 2026-12-07
 * [Merge #18: require posting reviews on the pr for review_stats](https://github.com/joseantoniopastorrivera-dev/services-and-processes-programming/commit/8fe52e0de010709a52cdb13e405277b687891221) in **services-and-processes-programming** · 2026-12-07
-* [Merge #22: require posting reviews on the pr for review_stats](https://github.com/joseantoniopastorrivera-dev/python-programming/commit/e49ea0c9ae10965faceaaeea6f33879d10ac26d2) in **python-programming** · 2026-12-07
-* [Merge #13: require posting reviews on the pr for review_stats](https://github.com/joseantoniopastorrivera-dev/professional-english/commit/ab21409058e6432f1c6ea570a02d170c00b73372) in **professional-english** · 2026-12-07
-* [docs(claude): require posting reviews on the PR for review_stats](https://github.com/joseantoniopastorrivera-dev/sustainability-in-productive-systems/commit/75fb6adc287a6ee899e14ac3eb6dd9ed2be5475d) in **sustainability-in-productive-systems** · 2026-12-07
 <!-- commits ends -->
 
 </td>
