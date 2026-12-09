@@ -58,7 +58,7 @@
 - **I'm currently working on:**
   - **[Federico (diabetes-tracker-app)](https://github.com/joseantoniopastorrivera-dev/diabetes-tracker-app):** an intelligent multimodal Telegram assistant built with the Google Gemini API, SQLite and Python for daily clinical and nutritional tracking.
   - **[claude-code-skills](https://github.com/joseantoniopastorrivera-dev/claude-code-skills):** my own plugin marketplace of Claude Code skills.
-  - **[Pokémon Isidra](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming/tree/main/pokemon-isidra):** a turn-based capture game set in my school, built with my classmates in C# (xUnit-tested core) and heading to Unity 6.
+  - **Pokémon Isidra:** a turn-based capture game set in my school, built with my classmates in C# (xUnit-tested core) and heading to Unity 6.
   - **My Final Degree Project (TFG):** a lost-and-found recovery system using QR codes linked to databases.
 - **I'm currently learning:** Data Access (files, JDBC), Services and Processes (Java threads, sockets), Interface Development (Swing with NetBeans), Multimedia and Mobile Programming (C#, Unity), Business Management Systems (Odoo 17), Cybersecurity (Python, Docker) and Digitalization. Also AI pathways on Google Cloud Skills Boost.
 - **Open to work:** seeking internships this year in software development, databases or tech environments.
@@ -79,7 +79,7 @@
 | [github-workflow-lab](https://github.com/joseantoniopastorrivera-dev/github-workflow-lab) | Lab to practice branches, issues, pull requests and CI | Git, gh, GitHub Actions |
 | [data-access](https://github.com/joseantoniopastorrivera-dev/data-access) | DataStock: stock management with files, JDBC and reusable components | Java, Maven, JUnit 5, MySQL |
 | [odoo-driving-school](https://github.com/joseantoniopastorrivera-dev/odoo-driving-school) | Driving school management module for Odoo 17 | Odoo 17, Python |
-| [Pokémon Isidra](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming/tree/main/pokemon-isidra) | Turn-based capture game set in my school, built with my classmates | C#, .NET, xUnit |
+| Pokémon Isidra | Turn-based capture game set in my school, built with my classmates | C#, .NET, xUnit |
 
 </details>
 
@@ -185,7 +185,7 @@ Updated daily with [Metrics](https://github.com/lowlighter/metrics). Public data
 - 🔭 **Ahora mismo trabajo en:**
   - **[Federico (diabetes-tracker-app)](https://github.com/joseantoniopastorrivera-dev/diabetes-tracker-app):** asistente inteligente multimodal para Telegram con la API de Google Gemini, SQLite y Python, para el seguimiento clínico y nutricional diario.
   - **[claude-code-skills](https://github.com/joseantoniopastorrivera-dev/claude-code-skills):** mi marketplace de plugins con skills propias de Claude Code.
-  - **[Pokémon Isidra](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming/tree/main/pokemon-isidra):** juego de captura por turnos ambientado en mi instituto, que hago con mis compañeros en C# (núcleo probado con xUnit) y que pasará a Unity 6.
+  - **Pokémon Isidra:** juego de captura por turnos ambientado en mi instituto, que hago con mis compañeros en C# (núcleo probado con xUnit) y que pasará a Unity 6.
   - **Mi Proyecto de Fin de Grado (TFG):** un sistema de recuperación de objetos perdidos mediante códigos QR asociados a bases de datos.
 - 🌱 **Estoy aprendiendo:** Acceso a Datos (ficheros, JDBC), Servicios y Procesos (hilos y sockets en Java), Desarrollo de Interfaces (Swing con NetBeans), Programación Multimedia y Dispositivos Móviles (C#, Unity), Sistemas de Gestión Empresarial (Odoo 17), Ciberseguridad (Python, Docker) y Digitalización. También itinerarios de IA en Google Cloud Skills Boost.
 - 💼 **Busco:** prácticas este curso en desarrollo de software, bases de datos o entornos tecnológicos.
