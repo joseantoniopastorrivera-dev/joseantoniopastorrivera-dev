@@ -18,7 +18,7 @@
 > *Sorted by last push · updated daily*
 
 <!-- projects starts -->
-* [multimedia-and-mobile-programming](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming) - C# programming, Unity game engine and multimedia development coursework for 2nd year of… · `C#` · 2026-12-08
+* [multimedia-and-mobile-programming](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming) - C# programming, Unity game engine and multimedia development coursework for 2nd year of… · `C#` · 2026-12-09
 * [github-workflow-lab](https://github.com/joseantoniopastorrivera-dev/github-workflow-lab) - Lab to practice branches, issues, pull requests, merges and CI with git and gh · `Python` · 2026-12-07
 * [sustainability-in-productive-systems](https://github.com/joseantoniopastorrivera-dev/sustainability-in-productive-systems) - Applied sustainability coursework: eco-efficiency, circular economy and environmental… · 2026-12-07
 * [services-and-processes-programming](https://github.com/joseantoniopastorrivera-dev/services-and-processes-programming) - Multithreading, concurrent processes, network sockets and secure services coursework for… · `Java` · 2026-12-07
@@ -36,9 +36,9 @@
 > *What I shipped most recently*
 
 <!-- commits starts -->
-* [Merge #26: add advanced oop exercises](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming/commit/d61ceebddb1fbae0cd3ca2b47f63d85990ef219e) in **multimedia-and-mobile-programming** · 2026-12-08
-* [ci(workflows): run the advanced OOP project in CI](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming/commit/5b99da3da0cec1f885289dd9ff80e40b6701929d) in **multimedia-and-mobile-programming** · 2026-12-08
-* [docs(transicion-java-csharp): describe the advanced OOP project](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming/commit/c8c76dbf000de44d0adb6320739db52f422d4ad5) in **multimedia-and-mobile-programming** · 2026-12-08
+* [Merge #32: move the game to its own repository](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming/commit/336bd8972509fbd35efb8bef16020437bfc88907) in **multimedia-and-mobile-programming** · 2026-12-09
+* [docs(readme): drop the pokemon-isidra folder from the layout](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming/commit/8828903cd05259748be11c5325681eb5624a541f) in **multimedia-and-mobile-programming** · 2026-12-09
+* [docs(claude): point to the pokemon-isidra repository](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming/commit/aebc623c655d7570eba248c21e2eca70463d33b1) in **multimedia-and-mobile-programming** · 2026-12-09
 * [Merge #22: require posting reviews on the pr for review_stats](https://github.com/joseantoniopastorrivera-dev/github-workflow-lab/commit/9625871cb2b4203a3286366f7a696b21df0fcaec) in **github-workflow-lab** · 2026-12-07
 * [docs(claude): require posting reviews on the PR for review_stats](https://github.com/joseantoniopastorrivera-dev/github-workflow-lab/commit/4ae24f8c38f7788115f21aae1a8a72c4cb681e56) in **github-workflow-lab** · 2026-12-07
 * [Merge #21: add code review statistics script](https://github.com/joseantoniopastorrivera-dev/github-workflow-lab/commit/599e82f16fd0f12f1f7130882376812c30bfb669) in **github-workflow-lab** · 2026-12-07
