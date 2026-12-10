@@ -18,12 +18,12 @@
 > *Sorted by last push · updated daily*
 
 <!-- projects starts -->
+* [professional-english](https://github.com/joseantoniopastorrivera-dev/professional-english) - Technical English coursework: reading, grammar, vocabulary and professional communication… · 2026-12-10
 * [multimedia-and-mobile-programming](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming) - C# programming, Unity game engine and multimedia development coursework for 2nd year of… · `C#` · 2026-12-09
 * [github-workflow-lab](https://github.com/joseantoniopastorrivera-dev/github-workflow-lab) - Lab to practice branches, issues, pull requests, merges and CI with git and gh · `Python` · 2026-12-07
 * [sustainability-in-productive-systems](https://github.com/joseantoniopastorrivera-dev/sustainability-in-productive-systems) - Applied sustainability coursework: eco-efficiency, circular economy and environmental… · 2026-12-07
 * [services-and-processes-programming](https://github.com/joseantoniopastorrivera-dev/services-and-processes-programming) - Multithreading, concurrent processes, network sockets and secure services coursework for… · `Java` · 2026-12-07
 * [python-programming](https://github.com/joseantoniopastorrivera-dev/python-programming) - Python programming coursework: exercises, collections, OOP and SQLite databases for 1st… · `Python` · 2026-12-07
-* [professional-english](https://github.com/joseantoniopastorrivera-dev/professional-english) - Technical English coursework: reading, grammar, vocabulary and professional communication… · 2026-12-07
 * [personal-employability-pathway-ii](https://github.com/joseantoniopastorrivera-dev/personal-employability-pathway-ii) - Entrepreneurship project (Diabetes Tracker App business plan) and job search coursework… · 2026-12-07
 * [personal-employability-pathway-i](https://github.com/joseantoniopastorrivera-dev/personal-employability-pathway-i) - Labor law, occupational risk prevention, career planning and CVs coursework for 1st year… · 2026-12-07
 <!-- projects ends -->
@@ -36,14 +36,14 @@
 > *What I shipped most recently*
 
 <!-- commits starts -->
+* [Merge #14: add session 3 and 4 class materials](https://github.com/joseantoniopastorrivera-dev/professional-english/commit/157cfccdf94115c6adb9bd20995b0e22d5470521) in **professional-english** · 2026-12-10
+* [feat(session-4-it-job-interviews-and-elevator-pitch): add session 4 materials](https://github.com/joseantoniopastorrivera-dev/professional-english/commit/a00f38d84c843d15c72726af361d3be2b737a116) in **professional-english** · 2026-12-10
+* [feat(session-3-past-simple-vs-past-continuous): add session 3 reading practices](https://github.com/joseantoniopastorrivera-dev/professional-english/commit/b087efd1ad0ac485c8cb0b62c305db4844372baa) in **professional-english** · 2026-12-10
 * [Merge #32: move the game to its own repository](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming/commit/336bd8972509fbd35efb8bef16020437bfc88907) in **multimedia-and-mobile-programming** · 2026-12-09
 * [docs(readme): drop the pokemon-isidra folder from the layout](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming/commit/8828903cd05259748be11c5325681eb5624a541f) in **multimedia-and-mobile-programming** · 2026-12-09
 * [docs(claude): point to the pokemon-isidra repository](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming/commit/aebc623c655d7570eba248c21e2eca70463d33b1) in **multimedia-and-mobile-programming** · 2026-12-09
 * [Merge #22: require posting reviews on the pr for review_stats](https://github.com/joseantoniopastorrivera-dev/github-workflow-lab/commit/9625871cb2b4203a3286366f7a696b21df0fcaec) in **github-workflow-lab** · 2026-12-07
 * [docs(claude): require posting reviews on the PR for review_stats](https://github.com/joseantoniopastorrivera-dev/github-workflow-lab/commit/4ae24f8c38f7788115f21aae1a8a72c4cb681e56) in **github-workflow-lab** · 2026-12-07
-* [Merge #21: add code review statistics script](https://github.com/joseantoniopastorrivera-dev/github-workflow-lab/commit/599e82f16fd0f12f1f7130882376812c30bfb669) in **github-workflow-lab** · 2026-12-07
-* [Merge #13: require posting reviews on the pr for review_stats](https://github.com/joseantoniopastorrivera-dev/sustainability-in-productive-systems/commit/0a3bf2ab474f3234b4bd764c875edde2105fc915) in **sustainability-in-productive-systems** · 2026-12-07
-* [Merge #18: require posting reviews on the pr for review_stats](https://github.com/joseantoniopastorrivera-dev/services-and-processes-programming/commit/8fe52e0de010709a52cdb13e405277b687891221) in **services-and-processes-programming** · 2026-12-07
 <!-- commits ends -->
 
 </td>
