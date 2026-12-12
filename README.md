@@ -18,14 +18,14 @@
 > *Sorted by last push · updated daily*
 
 <!-- projects starts -->
-* [business-management-systems](https://github.com/joseantoniopastorrivera-dev/business-management-systems) - ERP coursework with Odoo 17: installation, configuration, modules and custom development… · `JavaScript` · 2026-12-11
-* [professional-english](https://github.com/joseantoniopastorrivera-dev/professional-english) - Technical English coursework: reading, grammar, vocabulary and professional communication… · 2026-12-10
-* [multimedia-and-mobile-programming](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming) - C# programming, Unity game engine and multimedia development coursework for 2nd year of… · `C#` · 2026-12-09
-* [github-workflow-lab](https://github.com/joseantoniopastorrivera-dev/github-workflow-lab) - Lab to practice branches, issues, pull requests, merges and CI with git and gh · `Python` · 2026-12-07
-* [sustainability-in-productive-systems](https://github.com/joseantoniopastorrivera-dev/sustainability-in-productive-systems) - Applied sustainability coursework: eco-efficiency, circular economy and environmental… · 2026-12-07
-* [services-and-processes-programming](https://github.com/joseantoniopastorrivera-dev/services-and-processes-programming) - Multithreading, concurrent processes, network sockets and secure services coursework for… · `Java` · 2026-12-07
-* [python-programming](https://github.com/joseantoniopastorrivera-dev/python-programming) - Python programming coursework: exercises, collections, OOP and SQLite databases for 1st… · `Python` · 2026-12-07
-* [personal-employability-pathway-ii](https://github.com/joseantoniopastorrivera-dev/personal-employability-pathway-ii) - Entrepreneurship project (Diabetes Tracker App business plan) and job search coursework… · 2026-12-07
+* [github-workflow-lab](https://github.com/joseantoniopastorrivera-dev/github-workflow-lab) - Lab to practice branches, issues, pull requests, merges and CI with git and gh · `Python` · 2026-12-12
+* [diabetes-tracker-app](https://github.com/joseantoniopastorrivera-dev/diabetes-tracker-app) - Telegram bot that logs diabetes data from text, voice notes and sensor screenshots with… · `Python` · 2026-12-12
+* [derHirte-project](https://github.com/joseantoniopastorrivera-dev/derHirte-project) - Official derHirte hub: website, WeekCast podcast resources and project materials · `HTML` · 2026-12-12
+* [claude-code-skills](https://github.com/joseantoniopastorrivera-dev/claude-code-skills) - Personal Claude Code plugin marketplace: music library organizer, phase-based development… · `Python` · 2026-12-12
+* [sustainability-in-productive-systems](https://github.com/joseantoniopastorrivera-dev/sustainability-in-productive-systems) - Applied sustainability coursework: eco-efficiency, circular economy and environmental… · 2026-12-12
+* [services-and-processes-programming](https://github.com/joseantoniopastorrivera-dev/services-and-processes-programming) - Multithreading, concurrent processes, network sockets and secure services coursework for… · `Java` · 2026-12-12
+* [python-programming](https://github.com/joseantoniopastorrivera-dev/python-programming) - Python programming coursework: exercises, collections, OOP and SQLite databases for 1st… · `Python` · 2026-12-12
+* [professional-english](https://github.com/joseantoniopastorrivera-dev/professional-english) - Technical English coursework: reading, grammar, vocabulary and professional communication… · 2026-12-12
 <!-- projects ends -->
 
 </td>
@@ -36,14 +36,14 @@
 > *What I shipped most recently*
 
 <!-- commits starts -->
-* [Merge #17: add ut03 course materials and garaje reference module](https://github.com/joseantoniopastorrivera-dev/business-management-systems/commit/0097a7bd0a2ed3884ead6c08d7a4036eda21428b) in **business-management-systems** · 2026-12-11
-* [feat(ut03): add garaje Odoo module as reference](https://github.com/joseantoniopastorrivera-dev/business-management-systems/commit/d1713449a37b02b0d0d203616240bd9097973538) in **business-management-systems** · 2026-12-11
-* [docs(ut03): add rubric, Python summary and theory notes](https://github.com/joseantoniopastorrivera-dev/business-management-systems/commit/d365be6e927931ad2f37b76a725fa6cc6a63f409) in **business-management-systems** · 2026-12-11
-* [Merge #14: add session 3 and 4 class materials](https://github.com/joseantoniopastorrivera-dev/professional-english/commit/157cfccdf94115c6adb9bd20995b0e22d5470521) in **professional-english** · 2026-12-10
-* [feat(session-4-it-job-interviews-and-elevator-pitch): add session 4 materials](https://github.com/joseantoniopastorrivera-dev/professional-english/commit/a00f38d84c843d15c72726af361d3be2b737a116) in **professional-english** · 2026-12-10
-* [feat(session-3-past-simple-vs-past-continuous): add session 3 reading practices](https://github.com/joseantoniopastorrivera-dev/professional-english/commit/b087efd1ad0ac485c8cb0b62c305db4844372baa) in **professional-english** · 2026-12-10
-* [Merge #32: move the game to its own repository](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming/commit/336bd8972509fbd35efb8bef16020437bfc88907) in **multimedia-and-mobile-programming** · 2026-12-09
-* [docs(readme): drop the pokemon-isidra folder from the layout](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming/commit/8828903cd05259748be11c5325681eb5624a541f) in **multimedia-and-mobile-programming** · 2026-12-09
+* [Merge #22: require posting reviews on the pr for review_stats](https://github.com/joseantoniopastorrivera-dev/github-workflow-lab/commit/69bfb257fffb2caf59e622461ee073668ad064ee) in **github-workflow-lab** · 2026-12-07
+* [docs(claude): require posting reviews on the PR for review_stats](https://github.com/joseantoniopastorrivera-dev/github-workflow-lab/commit/f0b3c50fc689a849ee667161e1de58901de0e960) in **github-workflow-lab** · 2026-12-07
+* [Merge #21: add code review statistics script](https://github.com/joseantoniopastorrivera-dev/github-workflow-lab/commit/bc49a7bd9f4036ae0d2b361f9a3942eddd76263a) in **github-workflow-lab** · 2026-12-07
+* [Merge #13: require posting reviews on the pr for review_stats](https://github.com/joseantoniopastorrivera-dev/sustainability-in-productive-systems/commit/0a3bf2ab474f3234b4bd764c875edde2105fc915) in **sustainability-in-productive-systems** · 2026-12-07
+* [Merge #22: require posting reviews on the pr for review_stats](https://github.com/joseantoniopastorrivera-dev/diabetes-tracker-app/commit/ae821464c5da75912c4178159b6f58f422786e52) in **diabetes-tracker-app** · 2026-12-07
+* [Merge #13: require posting reviews on the pr for review_stats](https://github.com/joseantoniopastorrivera-dev/derHirte-project/commit/4742d906231c4f2b453bc50ea4e4edbf1c921a1e) in **derHirte-project** · 2026-12-07
+* [Merge #13: require posting reviews on the pr for review_stats](https://github.com/joseantoniopastorrivera-dev/claude-code-skills/commit/78f1b83047b87f2d23bf7833b9dc4ba9f7db2a6f) in **claude-code-skills** · 2026-12-07
+* [docs(claude): require posting reviews on the PR for review_stats](https://github.com/joseantoniopastorrivera-dev/sustainability-in-productive-systems/commit/75fb6adc287a6ee899e14ac3eb6dd9ed2be5475d) in **sustainability-in-productive-systems** · 2026-12-07
 <!-- commits ends -->
 
 </td>
