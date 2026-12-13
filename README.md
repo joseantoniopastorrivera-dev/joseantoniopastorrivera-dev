@@ -18,14 +18,14 @@
 > *Sorted by last push · updated daily*
 
 <!-- projects starts -->
-* [github-workflow-lab](https://github.com/joseantoniopastorrivera-dev/github-workflow-lab) - Lab to practice branches, issues, pull requests, merges and CI with git and gh · `Python` · 2026-12-12
-* [diabetes-tracker-app](https://github.com/joseantoniopastorrivera-dev/diabetes-tracker-app) - Telegram bot that logs diabetes data from text, voice notes and sensor screenshots with… · `Python` · 2026-12-12
-* [derHirte-project](https://github.com/joseantoniopastorrivera-dev/derHirte-project) - Official derHirte hub: website, WeekCast podcast resources and project materials · `HTML` · 2026-12-12
-* [claude-code-skills](https://github.com/joseantoniopastorrivera-dev/claude-code-skills) - Personal Claude Code plugin marketplace: music library organizer, phase-based development… · `Python` · 2026-12-12
-* [sustainability-in-productive-systems](https://github.com/joseantoniopastorrivera-dev/sustainability-in-productive-systems) - Applied sustainability coursework: eco-efficiency, circular economy and environmental… · 2026-12-12
-* [services-and-processes-programming](https://github.com/joseantoniopastorrivera-dev/services-and-processes-programming) - Multithreading, concurrent processes, network sockets and secure services coursework for… · `Java` · 2026-12-12
-* [python-programming](https://github.com/joseantoniopastorrivera-dev/python-programming) - Python programming coursework: exercises, collections, OOP and SQLite databases for 1st… · `Python` · 2026-12-12
-* [professional-english](https://github.com/joseantoniopastorrivera-dev/professional-english) - Technical English coursework: reading, grammar, vocabulary and professional communication… · 2026-12-12
+* [services-and-processes-programming](https://github.com/joseantoniopastorrivera-dev/services-and-processes-programming) - Multithreading, concurrent processes, network sockets and secure services coursework for… · `Java` · 2026-12-13
+* [python-programming](https://github.com/joseantoniopastorrivera-dev/python-programming) - Python programming coursework: exercises, collections, OOP and SQLite databases for 1st… · `Python` · 2026-12-13
+* [sustainability-in-productive-systems](https://github.com/joseantoniopastorrivera-dev/sustainability-in-productive-systems) - Applied sustainability coursework: eco-efficiency, circular economy and environmental… · 2026-12-13
+* [markup-languages](https://github.com/joseantoniopastorrivera-dev/markup-languages) - Markup languages coursework: HTML5, CSS3, XML, XSD, DTD, XSLT and XQuery for 1st year of… · `HTML` · 2026-12-13
+* [personal-employability-pathway-ii](https://github.com/joseantoniopastorrivera-dev/personal-employability-pathway-ii) - Entrepreneurship project (Diabetes Tracker App business plan) and job search coursework… · 2026-12-13
+* [professional-english](https://github.com/joseantoniopastorrivera-dev/professional-english) - Technical English coursework: reading, grammar, vocabulary and professional communication… · 2026-12-13
+* [mysql-databases](https://github.com/joseantoniopastorrivera-dev/mysql-databases) - Database design, SQL programming and administration coursework for 1st year of DAM · 2026-12-13
+* [personal-employability-pathway-i](https://github.com/joseantoniopastorrivera-dev/personal-employability-pathway-i) - Labor law, occupational risk prevention, career planning and CVs coursework for 1st year… · 2026-12-13
 <!-- projects ends -->
 
 </td>
@@ -36,14 +36,14 @@
 > *What I shipped most recently*
 
 <!-- commits starts -->
-* [Merge #22: require posting reviews on the pr for review_stats](https://github.com/joseantoniopastorrivera-dev/github-workflow-lab/commit/69bfb257fffb2caf59e622461ee073668ad064ee) in **github-workflow-lab** · 2026-12-07
-* [docs(claude): require posting reviews on the PR for review_stats](https://github.com/joseantoniopastorrivera-dev/github-workflow-lab/commit/f0b3c50fc689a849ee667161e1de58901de0e960) in **github-workflow-lab** · 2026-12-07
-* [Merge #21: add code review statistics script](https://github.com/joseantoniopastorrivera-dev/github-workflow-lab/commit/bc49a7bd9f4036ae0d2b361f9a3942eddd76263a) in **github-workflow-lab** · 2026-12-07
-* [Merge #13: require posting reviews on the pr for review_stats](https://github.com/joseantoniopastorrivera-dev/sustainability-in-productive-systems/commit/0a3bf2ab474f3234b4bd764c875edde2105fc915) in **sustainability-in-productive-systems** · 2026-12-07
-* [Merge #22: require posting reviews on the pr for review_stats](https://github.com/joseantoniopastorrivera-dev/diabetes-tracker-app/commit/ae821464c5da75912c4178159b6f58f422786e52) in **diabetes-tracker-app** · 2026-12-07
-* [Merge #13: require posting reviews on the pr for review_stats](https://github.com/joseantoniopastorrivera-dev/derHirte-project/commit/4742d906231c4f2b453bc50ea4e4edbf1c921a1e) in **derHirte-project** · 2026-12-07
-* [Merge #13: require posting reviews on the pr for review_stats](https://github.com/joseantoniopastorrivera-dev/claude-code-skills/commit/78f1b83047b87f2d23bf7833b9dc4ba9f7db2a6f) in **claude-code-skills** · 2026-12-07
-* [docs(claude): require posting reviews on the PR for review_stats](https://github.com/joseantoniopastorrivera-dev/sustainability-in-productive-systems/commit/75fb6adc287a6ee899e14ac3eb6dd9ed2be5475d) in **sustainability-in-productive-systems** · 2026-12-07
+* [Merge #20: sync readme with the repo contents](https://github.com/joseantoniopastorrivera-dev/services-and-processes-programming/commit/20e4df89def7dfe37586f3868b81c6cedea3501c) in **services-and-processes-programming** · 2026-12-13
+* [docs(readme): correct the UT2 key idea on deadlock](https://github.com/joseantoniopastorrivera-dev/services-and-processes-programming/commit/a759a1d6cfe0bb061a3c818c9a1a3444b333aefe) in **services-and-processes-programming** · 2026-12-13
+* [Merge #24: sync readme with the repository contents](https://github.com/joseantoniopastorrivera-dev/python-programming/commit/2c1af634fe86fb714a9ffcfd6eb7fe1805d55c09) in **python-programming** · 2026-12-13
+* [Merge #15: sync readme with the repository contents](https://github.com/joseantoniopastorrivera-dev/sustainability-in-productive-systems/commit/322d0d39feb87a346fa3c28242a37fa768fd6461) in **sustainability-in-productive-systems** · 2026-12-13
+* [docs(readme): sync README with the repo contents](https://github.com/joseantoniopastorrivera-dev/services-and-processes-programming/commit/2817009f859a7b82d45702b631bb414469ca8dcc) in **services-and-processes-programming** · 2026-12-13
+* [docs(readme): sync README with the repository contents](https://github.com/joseantoniopastorrivera-dev/python-programming/commit/ad85990f2266b7662701a7e4e8ef42b0e29c28fb) in **python-programming** · 2026-12-13
+* [docs(readme): sync README with the repository contents](https://github.com/joseantoniopastorrivera-dev/sustainability-in-productive-systems/commit/a8e04b6d255f586836886feb56e6ea9f4b4822a5) in **sustainability-in-productive-systems** · 2026-12-13
+* [Merge #23: sync the readme with the exercises, projects and ci](https://github.com/joseantoniopastorrivera-dev/markup-languages/commit/c68e7000a706b58d85cd1ee7e87c2702cf75440e) in **markup-languages** · 2026-12-13
 <!-- commits ends -->
 
 </td>
