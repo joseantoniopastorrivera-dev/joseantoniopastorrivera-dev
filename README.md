@@ -18,14 +18,14 @@
 > *Sorted by last push · updated daily*
 
 <!-- projects starts -->
+* [java-programming](https://github.com/joseantoniopastorrivera-dev/java-programming) - Java programming coursework, exercises and projects for 1st year of DAM · `Java` · 2026-12-15
+* [python-programming](https://github.com/joseantoniopastorrivera-dev/python-programming) - Python programming coursework: exercises, collections, OOP and SQLite databases for 1st… · `Python` · 2026-12-15
 * [services-and-processes-programming](https://github.com/joseantoniopastorrivera-dev/services-and-processes-programming) - Multithreading, concurrent processes, network sockets and secure services coursework for… · `Java` · 2026-12-14
 * [interface-development](https://github.com/joseantoniopastorrivera-dev/interface-development) - HCI, usability, accessibility and user interfaces (Java Swing and web) coursework for 2nd… · `Java` · 2026-12-14
-* [python-programming](https://github.com/joseantoniopastorrivera-dev/python-programming) - Python programming coursework: exercises, collections, OOP and SQLite databases for 1st… · `Python` · 2026-12-13
 * [sustainability-in-productive-systems](https://github.com/joseantoniopastorrivera-dev/sustainability-in-productive-systems) - Applied sustainability coursework: eco-efficiency, circular economy and environmental… · 2026-12-13
 * [markup-languages](https://github.com/joseantoniopastorrivera-dev/markup-languages) - Markup languages coursework: HTML5, CSS3, XML, XSD, DTD, XSLT and XQuery for 1st year of… · `HTML` · 2026-12-13
 * [personal-employability-pathway-ii](https://github.com/joseantoniopastorrivera-dev/personal-employability-pathway-ii) - Entrepreneurship project (Diabetes Tracker App business plan) and job search coursework… · 2026-12-13
 * [professional-english](https://github.com/joseantoniopastorrivera-dev/professional-english) - Technical English coursework: reading, grammar, vocabulary and professional communication… · 2026-12-13
-* [mysql-databases](https://github.com/joseantoniopastorrivera-dev/mysql-databases) - Database design, SQL programming and administration coursework for 1st year of DAM · 2026-12-13
 <!-- projects ends -->
 
 </td>
@@ -36,14 +36,14 @@
 > *What I shipped most recently*
 
 <!-- commits starts -->
+* [Merge #43: add 50 more self-checking exercises](https://github.com/joseantoniopastorrivera-dev/java-programming/commit/bd4de1d67c80eb6f3e3210dd4a334eae28139283) in **java-programming** · 2026-12-15
+* [feat(ut02-ut03): add InvertirCadaPalabra exercise](https://github.com/joseantoniopastorrivera-dev/java-programming/commit/0ce09100ebf97a3a1cc431bc0cf25df70f65e773) in **java-programming** · 2026-12-15
+* [feat(ut02-ut03): add ExtensionFichero exercise](https://github.com/joseantoniopastorrivera-dev/java-programming/commit/d280c8c6bd8c6dfc26920295f006e0c1b64efd83) in **java-programming** · 2026-12-15
 * [Merge #23: fix the blocks 5-7 code review findings](https://github.com/joseantoniopastorrivera-dev/services-and-processes-programming/commit/1368650254884eea99636f63ce964f13522cac2a) in **services-and-processes-programming** · 2026-12-14
 * [docs(ut2): fix four inaccurate answers for blocks 5-7](https://github.com/joseantoniopastorrivera-dev/services-and-processes-programming/commit/b10a39acdc3b36adec6714d1e45be311b6a5db8f) in **services-and-processes-programming** · 2026-12-14
 * [docs(ut2): describe the solved project in its README](https://github.com/joseantoniopastorrivera-dev/services-and-processes-programming/commit/79ada261e0c0523adea86d8203fd072283c7c716) in **services-and-processes-programming** · 2026-12-14
 * [Merge #18: add metabase session 1 notes and course index](https://github.com/joseantoniopastorrivera-dev/interface-development/commit/1e084c3dcd8730ad954723c13a1d78f33ecc1332) in **interface-development** · 2026-12-14
 * [docs(metabase): add course index](https://github.com/joseantoniopastorrivera-dev/interface-development/commit/24f5de88b8d38ec35f6f6d4d680dd9a40276bb71) in **interface-development** · 2026-12-14
-* [docs(metabase): track course progress](https://github.com/joseantoniopastorrivera-dev/interface-development/commit/c6d9bd6dda03b66132810aeb4a470b0cac40a34b) in **interface-development** · 2026-12-14
-* [Merge #24: sync readme with the repository contents](https://github.com/joseantoniopastorrivera-dev/python-programming/commit/2c1af634fe86fb714a9ffcfd6eb7fe1805d55c09) in **python-programming** · 2026-12-13
-* [Merge #15: sync readme with the repository contents](https://github.com/joseantoniopastorrivera-dev/sustainability-in-productive-systems/commit/322d0d39feb87a346fa3c28242a37fa768fd6461) in **sustainability-in-productive-systems** · 2026-12-13
 <!-- commits ends -->
 
 </td>
