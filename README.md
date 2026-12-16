@@ -18,8 +18,8 @@
 > *Sorted by last push · updated daily*
 
 <!-- projects starts -->
-* [java-programming](https://github.com/joseantoniopastorrivera-dev/java-programming) - Java programming coursework, exercises and projects for 1st year of DAM · `Java` · 2026-12-15
-* [python-programming](https://github.com/joseantoniopastorrivera-dev/python-programming) - Python programming coursework: exercises, collections, OOP and SQLite databases for 1st… · `Python` · 2026-12-15
+* [java-programming](https://github.com/joseantoniopastorrivera-dev/java-programming) - Java programming coursework, exercises and projects for 1st year of DAM · `Java` · 2026-12-16
+* [python-programming](https://github.com/joseantoniopastorrivera-dev/python-programming) - Python programming coursework: exercises, collections, OOP and SQLite databases for 1st… · `Python` · 2026-12-16
 * [services-and-processes-programming](https://github.com/joseantoniopastorrivera-dev/services-and-processes-programming) - Multithreading, concurrent processes, network sockets and secure services coursework for… · `Java` · 2026-12-14
 * [interface-development](https://github.com/joseantoniopastorrivera-dev/interface-development) - HCI, usability, accessibility and user interfaces (Java Swing and web) coursework for 2nd… · `Java` · 2026-12-14
 * [sustainability-in-productive-systems](https://github.com/joseantoniopastorrivera-dev/sustainability-in-productive-systems) - Applied sustainability coursework: eco-efficiency, circular economy and environmental… · 2026-12-13
@@ -36,14 +36,14 @@
 > *What I shipped most recently*
 
 <!-- commits starts -->
-* [Merge #43: add 50 more self-checking exercises](https://github.com/joseantoniopastorrivera-dev/java-programming/commit/bd4de1d67c80eb6f3e3210dd4a334eae28139283) in **java-programming** · 2026-12-15
-* [feat(ut02-ut03): add InvertirCadaPalabra exercise](https://github.com/joseantoniopastorrivera-dev/java-programming/commit/0ce09100ebf97a3a1cc431bc0cf25df70f65e773) in **java-programming** · 2026-12-15
-* [feat(ut02-ut03): add ExtensionFichero exercise](https://github.com/joseantoniopastorrivera-dev/java-programming/commit/d280c8c6bd8c6dfc26920295f006e0c1b64efd83) in **java-programming** · 2026-12-15
+* [Merge pull request #40 from joseantoniopastorrivera-dev/commit-authorship-rule](https://github.com/joseantoniopastorrivera-dev/java-programming/commit/0c5a5386695a8d1c07fb0683efaaf3e6650a4e5c) in **java-programming** · 2026-12-16
+* [Merge #25: add 60 self-checking exercises](https://github.com/joseantoniopastorrivera-dev/python-programming/commit/471c6dfcc9a4490862ee965f90a885efac3638f2) in **python-programming** · 2026-12-16
+* [feat(ut03): add fusionar_diccionarios exercise](https://github.com/joseantoniopastorrivera-dev/python-programming/commit/7a2fccfdd6f774f8d0c289c6051995cc88b1c607) in **python-programming** · 2026-12-16
+* [feat(ut03): add histograma_texto exercise](https://github.com/joseantoniopastorrivera-dev/python-programming/commit/b5229c29897a46e651f348268b27d64120d8ed9b) in **python-programming** · 2026-12-16
+* [Merge #43: add 50 more self-checking exercises](https://github.com/joseantoniopastorrivera-dev/java-programming/commit/927a4721e1ed0c4c917270b6e664880e42ec1662) in **java-programming** · 2026-12-15
+* [feat(ut02-ut03): add InvertirCadaPalabra exercise](https://github.com/joseantoniopastorrivera-dev/java-programming/commit/e85b2d1752dcfa91d8e8faf329bef929b087bacb) in **java-programming** · 2026-12-15
 * [Merge #23: fix the blocks 5-7 code review findings](https://github.com/joseantoniopastorrivera-dev/services-and-processes-programming/commit/1368650254884eea99636f63ce964f13522cac2a) in **services-and-processes-programming** · 2026-12-14
 * [docs(ut2): fix four inaccurate answers for blocks 5-7](https://github.com/joseantoniopastorrivera-dev/services-and-processes-programming/commit/b10a39acdc3b36adec6714d1e45be311b6a5db8f) in **services-and-processes-programming** · 2026-12-14
-* [docs(ut2): describe the solved project in its README](https://github.com/joseantoniopastorrivera-dev/services-and-processes-programming/commit/79ada261e0c0523adea86d8203fd072283c7c716) in **services-and-processes-programming** · 2026-12-14
-* [Merge #18: add metabase session 1 notes and course index](https://github.com/joseantoniopastorrivera-dev/interface-development/commit/1e084c3dcd8730ad954723c13a1d78f33ecc1332) in **interface-development** · 2026-12-14
-* [docs(metabase): add course index](https://github.com/joseantoniopastorrivera-dev/interface-development/commit/24f5de88b8d38ec35f6f6d4d680dd9a40276bb71) in **interface-development** · 2026-12-14
 <!-- commits ends -->
 
 </td>
