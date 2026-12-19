@@ -18,6 +18,7 @@
 > *Sorted by last push · updated daily*
 
 <!-- projects starts -->
+* [claude-academy-lab](https://github.com/joseantoniopastorrivera-dev/claude-academy-lab) - Notes, exercises and skill experiments from Anthropic Academy courses on Claude · `Python` · 2026-12-19
 * [multimedia-and-mobile-programming](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming) - C# programming, Unity game engine and multimedia development coursework for 2nd year of… · `C#` · 2026-12-17
 * [java-programming](https://github.com/joseantoniopastorrivera-dev/java-programming) - Java programming coursework, exercises and projects for 1st year of DAM · `Java` · 2026-12-16
 * [python-programming](https://github.com/joseantoniopastorrivera-dev/python-programming) - Python programming coursework: exercises, collections, OOP and SQLite databases for 1st… · `Python` · 2026-12-16
@@ -25,7 +26,6 @@
 * [interface-development](https://github.com/joseantoniopastorrivera-dev/interface-development) - HCI, usability, accessibility and user interfaces (Java Swing and web) coursework for 2nd… · `Java` · 2026-12-14
 * [sustainability-in-productive-systems](https://github.com/joseantoniopastorrivera-dev/sustainability-in-productive-systems) - Applied sustainability coursework: eco-efficiency, circular economy and environmental… · 2026-12-13
 * [markup-languages](https://github.com/joseantoniopastorrivera-dev/markup-languages) - Markup languages coursework: HTML5, CSS3, XML, XSD, DTD, XSLT and XQuery for 1st year of… · `HTML` · 2026-12-13
-* [personal-employability-pathway-ii](https://github.com/joseantoniopastorrivera-dev/personal-employability-pathway-ii) - Entrepreneurship project (Diabetes Tracker App business plan) and job search coursework… · 2026-12-13
 <!-- projects ends -->
 
 </td>
@@ -36,14 +36,14 @@
 > *What I shipped most recently*
 
 <!-- commits starts -->
+* [Merge #8: add claude platform 101 and the tasklist app](https://github.com/joseantoniopastorrivera-dev/claude-academy-lab/commit/f334b4dbf6f82677e07fd47ef5c2c911e20a562a) in **claude-academy-lab** · 2026-12-19
+* [docs(readme): drop the CI claim from Claude Platform 101](https://github.com/joseantoniopastorrivera-dev/claude-academy-lab/commit/aeb937fd14be62793067e413bc46fd65924c661b) in **claude-academy-lab** · 2026-12-19
+* [docs(readme): add Claude Platform 101 and the tasklist app](https://github.com/joseantoniopastorrivera-dev/claude-academy-lab/commit/e5f38e27ba5b1ae4dac6d5f87951be8abce3f0da) in **claude-academy-lab** · 2026-12-19
 * [Merge #94: add exercise 57 to hucha project](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming/commit/ccce7cb3a60ebe61e6a6acc34becd7e9ddb49266) in **multimedia-and-mobile-programming** · 2026-12-17
 * [Merge #93: add exercise 56 to hucha project](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming/commit/df2eea73d8be36f14714a00b22d4b2ea7bb2abab) in **multimedia-and-mobile-programming** · 2026-12-17
 * [Merge #92: add exercise 55 to hucha project](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming/commit/15e1f9f7370223cafb93a44b336444206cde13e8) in **multimedia-and-mobile-programming** · 2026-12-17
 * [Merge pull request #40 from joseantoniopastorrivera-dev/commit-authorship-rule](https://github.com/joseantoniopastorrivera-dev/java-programming/commit/0c5a5386695a8d1c07fb0683efaaf3e6650a4e5c) in **java-programming** · 2026-12-16
 * [Merge #25: add 60 self-checking exercises](https://github.com/joseantoniopastorrivera-dev/python-programming/commit/471c6dfcc9a4490862ee965f90a885efac3638f2) in **python-programming** · 2026-12-16
-* [feat(ut03): add fusionar_diccionarios exercise](https://github.com/joseantoniopastorrivera-dev/python-programming/commit/7a2fccfdd6f774f8d0c289c6051995cc88b1c607) in **python-programming** · 2026-12-16
-* [feat(ut03): add histograma_texto exercise](https://github.com/joseantoniopastorrivera-dev/python-programming/commit/b5229c29897a46e651f348268b27d64120d8ed9b) in **python-programming** · 2026-12-16
-* [Merge #43: add 50 more self-checking exercises](https://github.com/joseantoniopastorrivera-dev/java-programming/commit/927a4721e1ed0c4c917270b6e664880e42ec1662) in **java-programming** · 2026-12-15
 <!-- commits ends -->
 
 </td>
