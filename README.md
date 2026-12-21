@@ -57,6 +57,7 @@
 
 - **I'm currently working on:**
   - **[Federico (diabetes-tracker-app)](https://github.com/joseantoniopastorrivera-dev/diabetes-tracker-app):** an intelligent multimodal Telegram assistant built with the Google Gemini API, SQLite and Python for daily clinical and nutritional tracking.
+  - **[Expense Tracker](https://github.com/joseantoniopastorrivera-dev/expense-tracker):** an offline expense app for Android and iOS, built with React Native, TypeScript and SQLite. Gemini wrote the first version; I am auditing and fixing it with tests.
   - **[claude-code-skills](https://github.com/joseantoniopastorrivera-dev/claude-code-skills):** my own plugin marketplace of Claude Code skills.
   - **Pokémon Isidra:** a turn-based capture game set in my school, built with my classmates in C# (xUnit-tested core) and heading to Unity 6.
   - **My Final Degree Project (TFG):** a lost-and-found recovery system using QR codes linked to databases.
@@ -74,6 +75,7 @@
 | Project | What it is | Stack |
 |---|---|---|
 | [diabetes-tracker-app](https://github.com/joseantoniopastorrivera-dev/diabetes-tracker-app) | Telegram bot that logs diabetes data from text, voice notes and sensor screenshots with AI | Python, Gemini API, SQLite, pytest |
+| [expense-tracker](https://github.com/joseantoniopastorrivera-dev/expense-tracker) | Offline expense app for Android and iOS that exports its data for analysis in Metabase | React Native, Expo, TypeScript, SQLite, Jest |
 | [claude-code-skills](https://github.com/joseantoniopastorrivera-dev/claude-code-skills) | Plugin marketplace with my own Claude Code skills | Markdown, Python |
 | [derHirte-project](https://github.com/joseantoniopastorrivera-dev/derHirte-project) | Website of my derHirte brand and WeekCast podcast | HTML, CSS, JavaScript |
 | [github-workflow-lab](https://github.com/joseantoniopastorrivera-dev/github-workflow-lab) | Lab to practice branches, issues, pull requests and CI | Git, gh, GitHub Actions |
@@ -184,6 +186,7 @@ Updated daily with [Metrics](https://github.com/lowlighter/metrics). Public data
 
 - 🔭 **Ahora mismo trabajo en:**
   - **[Federico (diabetes-tracker-app)](https://github.com/joseantoniopastorrivera-dev/diabetes-tracker-app):** asistente inteligente multimodal para Telegram con la API de Google Gemini, SQLite y Python, para el seguimiento clínico y nutricional diario.
+  - **[Expense Tracker](https://github.com/joseantoniopastorrivera-dev/expense-tracker):** app de gastos sin conexión para Android e iOS, hecha con React Native, TypeScript y SQLite. Gemini escribió la primera versión; yo la audito y la corrijo con tests.
   - **[claude-code-skills](https://github.com/joseantoniopastorrivera-dev/claude-code-skills):** mi marketplace de plugins con skills propias de Claude Code.
   - **Pokémon Isidra:** juego de captura por turnos ambientado en mi instituto, que hago con mis compañeros en C# (núcleo probado con xUnit) y que pasará a Unity 6.
   - **Mi Proyecto de Fin de Grado (TFG):** un sistema de recuperación de objetos perdidos mediante códigos QR asociados a bases de datos.
