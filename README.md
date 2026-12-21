@@ -18,9 +18,9 @@
 > *Sorted by last push · updated daily*
 
 <!-- projects starts -->
+* [java-programming](https://github.com/joseantoniopastorrivera-dev/java-programming) - Java programming coursework, exercises and projects for 1st year of DAM · `Java` · 2026-12-20
 * [claude-academy-lab](https://github.com/joseantoniopastorrivera-dev/claude-academy-lab) - Notes, exercises and skill experiments from Anthropic Academy courses on Claude · `Python` · 2026-12-19
 * [multimedia-and-mobile-programming](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming) - C# programming, Unity game engine and multimedia development coursework for 2nd year of… · `C#` · 2026-12-17
-* [java-programming](https://github.com/joseantoniopastorrivera-dev/java-programming) - Java programming coursework, exercises and projects for 1st year of DAM · `Java` · 2026-12-16
 * [python-programming](https://github.com/joseantoniopastorrivera-dev/python-programming) - Python programming coursework: exercises, collections, OOP and SQLite databases for 1st… · `Python` · 2026-12-16
 * [services-and-processes-programming](https://github.com/joseantoniopastorrivera-dev/services-and-processes-programming) - Multithreading, concurrent processes, network sockets and secure services coursework for… · `Java` · 2026-12-14
 * [interface-development](https://github.com/joseantoniopastorrivera-dev/interface-development) - HCI, usability, accessibility and user interfaces (Java Swing and web) coursework for 2nd… · `Java` · 2026-12-14
@@ -36,14 +36,14 @@
 > *What I shipped most recently*
 
 <!-- commits starts -->
+* [Merge #44: add ten array exercises](https://github.com/joseantoniopastorrivera-dev/java-programming/commit/e36a4e3e8ddc9e933573636c74eb3190c2020478) in **java-programming** · 2026-12-20
+* [feat(ut02): add RachaMasLarga exercise to find the longest run of equal…](https://github.com/joseantoniopastorrivera-dev/java-programming/commit/5c4a79e91c2e83eeeff7347ef42c6eaa2b4c12c5) in **java-programming** · 2026-12-20
+* [feat(ut02): add IndiceEquilibrio exercise to find the first index whose left…](https://github.com/joseantoniopastorrivera-dev/java-programming/commit/ce54c4840db26449c8a2ab788dac5b9d81d2ec5d) in **java-programming** · 2026-12-20
 * [Merge #8: add claude platform 101 and the tasklist app](https://github.com/joseantoniopastorrivera-dev/claude-academy-lab/commit/f334b4dbf6f82677e07fd47ef5c2c911e20a562a) in **claude-academy-lab** · 2026-12-19
 * [docs(readme): drop the CI claim from Claude Platform 101](https://github.com/joseantoniopastorrivera-dev/claude-academy-lab/commit/aeb937fd14be62793067e413bc46fd65924c661b) in **claude-academy-lab** · 2026-12-19
 * [docs(readme): add Claude Platform 101 and the tasklist app](https://github.com/joseantoniopastorrivera-dev/claude-academy-lab/commit/e5f38e27ba5b1ae4dac6d5f87951be8abce3f0da) in **claude-academy-lab** · 2026-12-19
 * [Merge #94: add exercise 57 to hucha project](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming/commit/ccce7cb3a60ebe61e6a6acc34becd7e9ddb49266) in **multimedia-and-mobile-programming** · 2026-12-17
 * [Merge #93: add exercise 56 to hucha project](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming/commit/df2eea73d8be36f14714a00b22d4b2ea7bb2abab) in **multimedia-and-mobile-programming** · 2026-12-17
-* [Merge #92: add exercise 55 to hucha project](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming/commit/15e1f9f7370223cafb93a44b336444206cde13e8) in **multimedia-and-mobile-programming** · 2026-12-17
-* [Merge pull request #40 from joseantoniopastorrivera-dev/commit-authorship-rule](https://github.com/joseantoniopastorrivera-dev/java-programming/commit/0c5a5386695a8d1c07fb0683efaaf3e6650a4e5c) in **java-programming** · 2026-12-16
-* [Merge #25: add 60 self-checking exercises](https://github.com/joseantoniopastorrivera-dev/python-programming/commit/471c6dfcc9a4490862ee965f90a885efac3638f2) in **python-programming** · 2026-12-16
 <!-- commits ends -->
 
 </td>
