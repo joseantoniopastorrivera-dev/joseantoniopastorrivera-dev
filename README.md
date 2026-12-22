@@ -18,14 +18,14 @@
 > *Sorted by last push · updated daily*
 
 <!-- projects starts -->
-* [java-programming](https://github.com/joseantoniopastorrivera-dev/java-programming) - Java programming coursework, exercises and projects for 1st year of DAM · `Java` · 2026-12-20
-* [claude-academy-lab](https://github.com/joseantoniopastorrivera-dev/claude-academy-lab) - Notes, exercises and skill experiments from Anthropic Academy courses on Claude · `Python` · 2026-12-19
-* [multimedia-and-mobile-programming](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming) - C# programming, Unity game engine and multimedia development coursework for 2nd year of… · `C#` · 2026-12-17
-* [python-programming](https://github.com/joseantoniopastorrivera-dev/python-programming) - Python programming coursework: exercises, collections, OOP and SQLite databases for 1st… · `Python` · 2026-12-16
-* [services-and-processes-programming](https://github.com/joseantoniopastorrivera-dev/services-and-processes-programming) - Multithreading, concurrent processes, network sockets and secure services coursework for… · `Java` · 2026-12-14
-* [interface-development](https://github.com/joseantoniopastorrivera-dev/interface-development) - HCI, usability, accessibility and user interfaces (Java Swing and web) coursework for 2nd… · `Java` · 2026-12-14
-* [sustainability-in-productive-systems](https://github.com/joseantoniopastorrivera-dev/sustainability-in-productive-systems) - Applied sustainability coursework: eco-efficiency, circular economy and environmental… · 2026-12-13
-* [markup-languages](https://github.com/joseantoniopastorrivera-dev/markup-languages) - Markup languages coursework: HTML5, CSS3, XML, XSD, DTD, XSLT and XQuery for 1st year of… · `HTML` · 2026-12-13
+* [expense-tracker](https://github.com/joseantoniopastorrivera-dev/expense-tracker) - Personal expense tracking app written in TypeScript · `TypeScript` · 2026-12-22
+* [python-programming](https://github.com/joseantoniopastorrivera-dev/python-programming) - Python programming coursework: exercises, collections, OOP and SQLite databases for 1st… · `Python` · 2026-12-21
+* [java-programming](https://github.com/joseantoniopastorrivera-dev/java-programming) - Java programming coursework, exercises and projects for 1st year of DAM · `Java` · 2026-12-21
+* [mysql-databases](https://github.com/joseantoniopastorrivera-dev/mysql-databases) - Database design, SQL programming and administration coursework for 1st year of DAM · 2026-12-21
+* [multimedia-and-mobile-programming](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming) - C# programming, Unity game engine and multimedia development coursework for 2nd year of… · `C#` · 2026-12-21
+* [claude-academy-lab](https://github.com/joseantoniopastorrivera-dev/claude-academy-lab) - Notes, exercises and skill experiments from Anthropic Academy courses on Claude · `Python` · 2026-12-21
+* [sustainability-in-productive-systems](https://github.com/joseantoniopastorrivera-dev/sustainability-in-productive-systems) - Applied sustainability coursework: eco-efficiency, circular economy and environmental… · 2026-12-21
+* [services-and-processes-programming](https://github.com/joseantoniopastorrivera-dev/services-and-processes-programming) - Multithreading, concurrent processes, network sockets and secure services coursework for… · `Java` · 2026-12-21
 <!-- projects ends -->
 
 </td>
@@ -36,14 +36,14 @@
 > *What I shipped most recently*
 
 <!-- commits starts -->
-* [Merge #44: add ten array exercises](https://github.com/joseantoniopastorrivera-dev/java-programming/commit/e36a4e3e8ddc9e933573636c74eb3190c2020478) in **java-programming** · 2026-12-20
-* [feat(ut02): add RachaMasLarga exercise to find the longest run of equal…](https://github.com/joseantoniopastorrivera-dev/java-programming/commit/5c4a79e91c2e83eeeff7347ef42c6eaa2b4c12c5) in **java-programming** · 2026-12-20
-* [feat(ut02): add IndiceEquilibrio exercise to find the first index whose left…](https://github.com/joseantoniopastorrivera-dev/java-programming/commit/ce54c4840db26449c8a2ab788dac5b9d81d2ec5d) in **java-programming** · 2026-12-20
-* [Merge #8: add claude platform 101 and the tasklist app](https://github.com/joseantoniopastorrivera-dev/claude-academy-lab/commit/f334b4dbf6f82677e07fd47ef5c2c911e20a562a) in **claude-academy-lab** · 2026-12-19
-* [docs(readme): drop the CI claim from Claude Platform 101](https://github.com/joseantoniopastorrivera-dev/claude-academy-lab/commit/aeb937fd14be62793067e413bc46fd65924c661b) in **claude-academy-lab** · 2026-12-19
-* [docs(readme): add Claude Platform 101 and the tasklist app](https://github.com/joseantoniopastorrivera-dev/claude-academy-lab/commit/e5f38e27ba5b1ae4dac6d5f87951be8abce3f0da) in **claude-academy-lab** · 2026-12-19
-* [Merge #94: add exercise 57 to hucha project](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming/commit/ccce7cb3a60ebe61e6a6acc34becd7e9ddb49266) in **multimedia-and-mobile-programming** · 2026-12-17
-* [Merge #93: add exercise 56 to hucha project](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming/commit/df2eea73d8be36f14714a00b22d4b2ea7bb2abab) in **multimedia-and-mobile-programming** · 2026-12-17
+* [Merge #13: tighten the docs and correct two outdated statements](https://github.com/joseantoniopastorrivera-dev/expense-tracker/commit/7c5f53d56dec577fe4fe48ff3110974dd5391aff) in **expense-tracker** · 2026-12-22
+* [docs: correct two outdated statements](https://github.com/joseantoniopastorrivera-dev/expense-tracker/commit/a031b0b51d79bd054ac410a7b6e18e96cc931237) in **expense-tracker** · 2026-12-22
+* [docs: tighten the prose of the README and docs](https://github.com/joseantoniopastorrivera-dev/expense-tracker/commit/f1f8c8166b7fd1979baf8fa281696eafdfa2bae9) in **expense-tracker** · 2026-12-22
+* [Merge #98: write schema comments in english](https://github.com/joseantoniopastorrivera-dev/mysql-databases/commit/5ecaa730a2ac668f68f930240d02e275cdec0300) in **mysql-databases** · 2026-12-21
+* [docs(hucha-sql): write schema comments in English](https://github.com/joseantoniopastorrivera-dev/mysql-databases/commit/416cb6e0ddd172645490705dd73ff3c4f2b3f73e) in **mysql-databases** · 2026-12-21
+* [Merge #97: add exercise 78, raise salaries in Madrid departments](https://github.com/joseantoniopastorrivera-dev/mysql-databases/commit/433fd19a38a444665a3719f5e3150e5b4e5bc8c3) in **mysql-databases** · 2026-12-21
+* [Merge #26: chain branch creation with the commands that depend on it](https://github.com/joseantoniopastorrivera-dev/python-programming/commit/2d7df55d941a13743ad46c5e2d6e4890754dae73) in **python-programming** · 2026-12-21
+* [Merge #95: chain branch creation with the commands that depend on it](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming/commit/07c5ee2218bddadecc8a40d2640d6d5d2583a3d1) in **multimedia-and-mobile-programming** · 2026-12-21
 <!-- commits ends -->
 
 </td>
