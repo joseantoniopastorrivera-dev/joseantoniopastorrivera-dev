@@ -18,14 +18,14 @@
 > *Sorted by last push · updated daily*
 
 <!-- projects starts -->
-* [expense-tracker](https://github.com/joseantoniopastorrivera-dev/expense-tracker) - Personal expense tracking app written in TypeScript · `TypeScript` · 2026-12-22
-* [python-programming](https://github.com/joseantoniopastorrivera-dev/python-programming) - Python programming coursework: exercises, collections, OOP and SQLite databases for 1st… · `Python` · 2026-12-21
-* [java-programming](https://github.com/joseantoniopastorrivera-dev/java-programming) - Java programming coursework, exercises and projects for 1st year of DAM · `Java` · 2026-12-21
-* [mysql-databases](https://github.com/joseantoniopastorrivera-dev/mysql-databases) - Database design, SQL programming and administration coursework for 1st year of DAM · 2026-12-21
-* [multimedia-and-mobile-programming](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming) - C# programming, Unity game engine and multimedia development coursework for 2nd year of… · `C#` · 2026-12-21
-* [claude-academy-lab](https://github.com/joseantoniopastorrivera-dev/claude-academy-lab) - Notes, exercises and skill experiments from Anthropic Academy courses on Claude · `Python` · 2026-12-21
-* [sustainability-in-productive-systems](https://github.com/joseantoniopastorrivera-dev/sustainability-in-productive-systems) - Applied sustainability coursework: eco-efficiency, circular economy and environmental… · 2026-12-21
-* [services-and-processes-programming](https://github.com/joseantoniopastorrivera-dev/services-and-processes-programming) - Multithreading, concurrent processes, network sockets and secure services coursework for… · `Java` · 2026-12-21
+* [expense-tracker](https://github.com/joseantoniopastorrivera-dev/expense-tracker) - Personal expense tracking app written in TypeScript · `TypeScript` · 2026-12-23
+* [java-programming](https://github.com/joseantoniopastorrivera-dev/java-programming) - Java programming coursework, exercises and projects for 1st year of DAM · `Java` · 2026-12-23
+* [business-management-systems](https://github.com/joseantoniopastorrivera-dev/business-management-systems) - ERP coursework with Odoo 17: installation, configuration, modules and custom development… · `JavaScript` · 2026-12-23
+* [computer-systems](https://github.com/joseantoniopastorrivera-dev/computer-systems) - Operating systems, hardware, networks, Bash scripting and system administration: theory… · `HTML` · 2026-12-23
+* [development-environments](https://github.com/joseantoniopastorrivera-dev/development-environments) - Development environments coursework: IDEs, version control, testing and UML for 1st year… · `HTML` · 2026-12-23
+* [derHirte-project](https://github.com/joseantoniopastorrivera-dev/derHirte-project) - Official derHirte hub: website, WeekCast podcast resources and project materials · `HTML` · 2026-12-23
+* [multimedia-and-mobile-programming](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming) - C# programming, Unity game engine and multimedia development coursework for 2nd year of… · `C#` · 2026-12-23
+* [interface-development](https://github.com/joseantoniopastorrivera-dev/interface-development) - HCI, usability, accessibility and user interfaces (Java Swing and web) coursework for 2nd… · `Java` · 2026-12-23
 <!-- projects ends -->
 
 </td>
@@ -36,14 +36,14 @@
 > *What I shipped most recently*
 
 <!-- commits starts -->
-* [Merge #13: tighten the docs and correct two outdated statements](https://github.com/joseantoniopastorrivera-dev/expense-tracker/commit/7c5f53d56dec577fe4fe48ff3110974dd5391aff) in **expense-tracker** · 2026-12-22
-* [docs: correct two outdated statements](https://github.com/joseantoniopastorrivera-dev/expense-tracker/commit/a031b0b51d79bd054ac410a7b6e18e96cc931237) in **expense-tracker** · 2026-12-22
-* [docs: tighten the prose of the README and docs](https://github.com/joseantoniopastorrivera-dev/expense-tracker/commit/f1f8c8166b7fd1979baf8fa281696eafdfa2bae9) in **expense-tracker** · 2026-12-22
-* [Merge #98: write schema comments in english](https://github.com/joseantoniopastorrivera-dev/mysql-databases/commit/5ecaa730a2ac668f68f930240d02e275cdec0300) in **mysql-databases** · 2026-12-21
-* [docs(hucha-sql): write schema comments in English](https://github.com/joseantoniopastorrivera-dev/mysql-databases/commit/416cb6e0ddd172645490705dd73ff3c4f2b3f73e) in **mysql-databases** · 2026-12-21
-* [Merge #97: add exercise 78, raise salaries in Madrid departments](https://github.com/joseantoniopastorrivera-dev/mysql-databases/commit/433fd19a38a444665a3719f5e3150e5b4e5bc8c3) in **mysql-databases** · 2026-12-21
-* [Merge #26: chain branch creation with the commands that depend on it](https://github.com/joseantoniopastorrivera-dev/python-programming/commit/2d7df55d941a13743ad46c5e2d6e4890754dae73) in **python-programming** · 2026-12-21
-* [Merge #95: chain branch creation with the commands that depend on it](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming/commit/07c5ee2218bddadecc8a40d2640d6d5d2583a3d1) in **multimedia-and-mobile-programming** · 2026-12-21
+* [Merge #24: move the icon that clears the place out of its button](https://github.com/joseantoniopastorrivera-dev/expense-tracker/commit/ba6382894840c8d85b78ce8c611e42d6465fc9df) in **expense-tracker** · 2026-12-23
+* [Merge #50: tighten exercise statements and restore a formula sign](https://github.com/joseantoniopastorrivera-dev/java-programming/commit/ec6c041c7708960aad96f71964a268da784d78ac) in **java-programming** · 2026-12-23
+* [Merge #22: complete the screenshot index and correct the start note](https://github.com/joseantoniopastorrivera-dev/business-management-systems/commit/242b6df05f9071824f441b792f5d8c4f5d0cc1c1) in **business-management-systems** · 2026-12-23
+* [Merge #18: plain wording and corrected facts](https://github.com/joseantoniopastorrivera-dev/computer-systems/commit/9bf24b3741120187a3d06531b441fe50663869d4) in **computer-systems** · 2026-12-23
+* [Merge #19: plain principles and corrected facts](https://github.com/joseantoniopastorrivera-dev/development-environments/commit/08d06084d0fe00ace1acf6a65e8c7941503eed23) in **development-environments** · 2026-12-23
+* [fix(app): move the icon that clears the place out of its button](https://github.com/joseantoniopastorrivera-dev/expense-tracker/commit/7b524c157b4e2c354501bfa47951ed125df05219) in **expense-tracker** · 2026-12-23
+* [docs(ut11): drop the ordinal from three mock exams](https://github.com/joseantoniopastorrivera-dev/java-programming/commit/b452cfc954916a8424048894dff0547b7e305177) in **java-programming** · 2026-12-23
+* [docs(ut09): restore the plus sign in the grade formula](https://github.com/joseantoniopastorrivera-dev/java-programming/commit/5b05ad11d6c12f50feb33ef7f38eb0a79026e8f5) in **java-programming** · 2026-12-23
 <!-- commits ends -->
 
 </td>
