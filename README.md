@@ -18,6 +18,7 @@
 > *Sorted by last push · updated daily*
 
 <!-- projects starts -->
+* [claude-code-skills](https://github.com/joseantoniopastorrivera-dev/claude-code-skills) - Marketplace of Claude Code and Cowork skills, free to use: exam preparation, job… · `Python` · 2026-12-24
 * [expense-tracker](https://github.com/joseantoniopastorrivera-dev/expense-tracker) - Personal expense tracking app written in TypeScript · `TypeScript` · 2026-12-23
 * [java-programming](https://github.com/joseantoniopastorrivera-dev/java-programming) - Java programming coursework, exercises and projects for 1st year of DAM · `Java` · 2026-12-23
 * [business-management-systems](https://github.com/joseantoniopastorrivera-dev/business-management-systems) - ERP coursework with Odoo 17: installation, configuration, modules and custom development… · `JavaScript` · 2026-12-23
@@ -25,7 +26,6 @@
 * [development-environments](https://github.com/joseantoniopastorrivera-dev/development-environments) - Development environments coursework: IDEs, version control, testing and UML for 1st year… · `HTML` · 2026-12-23
 * [derHirte-project](https://github.com/joseantoniopastorrivera-dev/derHirte-project) - Official derHirte hub: website, WeekCast podcast resources and project materials · `HTML` · 2026-12-23
 * [multimedia-and-mobile-programming](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming) - C# programming, Unity game engine and multimedia development coursework for 2nd year of… · `C#` · 2026-12-23
-* [interface-development](https://github.com/joseantoniopastorrivera-dev/interface-development) - HCI, usability, accessibility and user interfaces (Java Swing and web) coursework for 2nd… · `Java` · 2026-12-23
 <!-- projects ends -->
 
 </td>
@@ -36,14 +36,14 @@
 > *What I shipped most recently*
 
 <!-- commits starts -->
+* [Merge #42: close skill-lifecycle 0.8.1](https://github.com/joseantoniopastorrivera-dev/claude-code-skills/commit/372dd44d56ef2a1f69b4a40faae1be5789ffbf60) in **claude-code-skills** · 2026-12-24
+* [chore(skill-lifecycle): bump to 0.8.1](https://github.com/joseantoniopastorrivera-dev/claude-code-skills/commit/c789c3b2bac0a01423fe3dff683de0531850d158) in **claude-code-skills** · 2026-12-24
+* [test(skill-lifecycle): make two finalize-skill cases harder](https://github.com/joseantoniopastorrivera-dev/claude-code-skills/commit/3b364f3f288f15bc3f21ab75a769277654cbd6c8) in **claude-code-skills** · 2026-12-24
 * [Merge #24: move the icon that clears the place out of its button](https://github.com/joseantoniopastorrivera-dev/expense-tracker/commit/ba6382894840c8d85b78ce8c611e42d6465fc9df) in **expense-tracker** · 2026-12-23
 * [Merge #50: tighten exercise statements and restore a formula sign](https://github.com/joseantoniopastorrivera-dev/java-programming/commit/ec6c041c7708960aad96f71964a268da784d78ac) in **java-programming** · 2026-12-23
 * [Merge #22: complete the screenshot index and correct the start note](https://github.com/joseantoniopastorrivera-dev/business-management-systems/commit/242b6df05f9071824f441b792f5d8c4f5d0cc1c1) in **business-management-systems** · 2026-12-23
 * [Merge #18: plain wording and corrected facts](https://github.com/joseantoniopastorrivera-dev/computer-systems/commit/9bf24b3741120187a3d06531b441fe50663869d4) in **computer-systems** · 2026-12-23
-* [Merge #19: plain principles and corrected facts](https://github.com/joseantoniopastorrivera-dev/development-environments/commit/08d06084d0fe00ace1acf6a65e8c7941503eed23) in **development-environments** · 2026-12-23
 * [fix(app): move the icon that clears the place out of its button](https://github.com/joseantoniopastorrivera-dev/expense-tracker/commit/7b524c157b4e2c354501bfa47951ed125df05219) in **expense-tracker** · 2026-12-23
-* [docs(ut11): drop the ordinal from three mock exams](https://github.com/joseantoniopastorrivera-dev/java-programming/commit/b452cfc954916a8424048894dff0547b7e305177) in **java-programming** · 2026-12-23
-* [docs(ut09): restore the plus sign in the grade formula](https://github.com/joseantoniopastorrivera-dev/java-programming/commit/5b05ad11d6c12f50feb33ef7f38eb0a79026e8f5) in **java-programming** · 2026-12-23
 <!-- commits ends -->
 
 </td>
