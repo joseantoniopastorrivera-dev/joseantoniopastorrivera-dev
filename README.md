@@ -18,7 +18,7 @@
 > *Sorted by last push · updated daily*
 
 <!-- projects starts -->
-* [claude-code-skills](https://github.com/joseantoniopastorrivera-dev/claude-code-skills) - Marketplace of Claude Code and Cowork skills, free to use: exam preparation, job… · `Python` · 2026-12-24
+* [claude-code-skills](https://github.com/joseantoniopastorrivera-dev/claude-code-skills) - Marketplace of Claude Code and Cowork skills, free to use: exam preparation, job… · `Python` · 2026-12-25
 * [expense-tracker](https://github.com/joseantoniopastorrivera-dev/expense-tracker) - Personal expense tracking app written in TypeScript · `TypeScript` · 2026-12-23
 * [java-programming](https://github.com/joseantoniopastorrivera-dev/java-programming) - Java programming coursework, exercises and projects for 1st year of DAM · `Java` · 2026-12-23
 * [business-management-systems](https://github.com/joseantoniopastorrivera-dev/business-management-systems) - ERP coursework with Odoo 17: installation, configuration, modules and custom development… · `JavaScript` · 2026-12-23
@@ -36,9 +36,9 @@
 > *What I shipped most recently*
 
 <!-- commits starts -->
-* [Merge #42: close skill-lifecycle 0.8.1](https://github.com/joseantoniopastorrivera-dev/claude-code-skills/commit/372dd44d56ef2a1f69b4a40faae1be5789ffbf60) in **claude-code-skills** · 2026-12-24
-* [chore(skill-lifecycle): bump to 0.8.1](https://github.com/joseantoniopastorrivera-dev/claude-code-skills/commit/c789c3b2bac0a01423fe3dff683de0531850d158) in **claude-code-skills** · 2026-12-24
-* [test(skill-lifecycle): make two finalize-skill cases harder](https://github.com/joseantoniopastorrivera-dev/claude-code-skills/commit/3b364f3f288f15bc3f21ab75a769277654cbd6c8) in **claude-code-skills** · 2026-12-24
+* [Merge #45: never send an application in job-applications 1.1.0](https://github.com/joseantoniopastorrivera-dev/claude-code-skills/commit/b523785b2b41526047cf7178a8709853fc9eabb5) in **claude-code-skills** · 2026-12-25
+* [docs(job-applications): state what the skills check can miss](https://github.com/joseantoniopastorrivera-dev/claude-code-skills/commit/e059b74f7f9e1a8ef9af2132273bf829d3569fff) in **claude-code-skills** · 2026-12-25
+* [docs(job-applications): add the measured results of 1.1.0](https://github.com/joseantoniopastorrivera-dev/claude-code-skills/commit/74145a2cf44e9bd00334e4a470becf480e74b2ce) in **claude-code-skills** · 2026-12-25
 * [Merge #24: move the icon that clears the place out of its button](https://github.com/joseantoniopastorrivera-dev/expense-tracker/commit/ba6382894840c8d85b78ce8c611e42d6465fc9df) in **expense-tracker** · 2026-12-23
 * [Merge #50: tighten exercise statements and restore a formula sign](https://github.com/joseantoniopastorrivera-dev/java-programming/commit/ec6c041c7708960aad96f71964a268da784d78ac) in **java-programming** · 2026-12-23
 * [Merge #22: complete the screenshot index and correct the start note](https://github.com/joseantoniopastorrivera-dev/business-management-systems/commit/242b6df05f9071824f441b792f5d8c4f5d0cc1c1) in **business-management-systems** · 2026-12-23
