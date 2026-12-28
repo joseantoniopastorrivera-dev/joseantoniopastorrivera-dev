@@ -33,7 +33,7 @@
 
 ### Latest commits
 
-> *What I shipped most recently*
+> *Newest first · updated daily*
 
 <!-- commits starts -->
 * [Merge #57: replace the header topics with action verbs](https://github.com/joseantoniopastorrivera-dev/claude-code-skills/commit/978301d300f0ca24d26ec07a8319dbac3a5832da) in **claude-code-skills** · 2026-12-27
