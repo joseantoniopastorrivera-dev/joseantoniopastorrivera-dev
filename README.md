@@ -1,6 +1,6 @@
 # José Antonio Pastor Rivera
 
-2nd year **Multiplatform Application Development (DAM)** student at *IES Isidra de Guzmán*. Software & AI enthusiast: I publish my coursework, my Claude Code skills and my side projects here almost every day.
+2nd year **Multiplatform Application Development (DAM)** student at *IES Isidra de Guzmán*. I'm into software and AI, and I publish my coursework, my Claude Code skills and my side projects here almost every day.
 
 📍 Alcalá de Henares, Madrid · 🎓 DAM 2025-27 · 💼 Looking for internships · 📧 [joseantoniopastorrivera@gmail.com](mailto:joseantoniopastorrivera@gmail.com)
 
@@ -33,7 +33,7 @@
 
 ### Latest commits
 
-> *What I shipped most recently*
+> *Newest first · updated daily*
 
 <!-- commits starts -->
 * [Merge #57: replace the header topics with action verbs](https://github.com/joseantoniopastorrivera-dev/claude-code-skills/commit/978301d300f0ca24d26ec07a8319dbac3a5832da) in **claude-code-skills** · 2026-12-27
@@ -62,7 +62,7 @@
   - **Pokémon Isidra:** a turn-based capture game set in my school, built with my classmates in C# (xUnit-tested core) and heading to Unity 6.
   - **My Final Degree Project (TFG):** a lost-and-found recovery system using QR codes linked to databases.
 - **I'm currently learning:** Data Access (files, JDBC), Services and Processes (Java threads, sockets), Interface Development (Swing with NetBeans), Multimedia and Mobile Programming (C#, Unity), Business Management Systems (Odoo 17), Cybersecurity (Python, Docker) and Digitalization. Also AI pathways on Google Cloud Skills Boost.
-- **Open to work:** seeking internships this year in software development, databases or tech environments.
+- **Open to work:** I'm looking for internships this year in software development, databases or other areas of tech.
 - **I'm looking to collaborate on:** software projects, cross-platform apps or other tech ideas.
 - **Ask me about:** Java (JDBC, concurrency, Swing), Python, SQL/MySQL, Unity, Claude Code skills or my class repositories.
 - **Fun facts:** techno DJ and creator of the *WeekCast* podcast as **@derHirteMusic** · League of Legends and Wild Rift player (Master II) · Clash of Clans co-leader (Legend III) · padel, MTB and gym · always planning the next getaway.
