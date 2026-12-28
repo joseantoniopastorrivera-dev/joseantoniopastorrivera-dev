@@ -18,14 +18,14 @@
 > *Sorted by last push · updated daily*
 
 <!-- projects starts -->
-* [claude-code-skills](https://github.com/joseantoniopastorrivera-dev/claude-code-skills) - Marketplace of Claude Code and Cowork skills, free to use: exam preparation, job… · `Python` · 2026-12-27
+* [claude-code-skills](https://github.com/joseantoniopastorrivera-dev/claude-code-skills) - Free-to-use skills for Claude Code and Cowork, in a plugin marketplace: study for exams… · `Python` · 2026-12-27
+* [multimedia-and-mobile-programming](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming) - C# programming, Unity game engine and multimedia development coursework for 2nd year of… · `C#` · 2026-12-27
+* [services-and-processes-programming](https://github.com/joseantoniopastorrivera-dev/services-and-processes-programming) - Multithreading, concurrent processes, network sockets and secure services coursework for… · `Java` · 2026-12-27
+* [business-management-systems](https://github.com/joseantoniopastorrivera-dev/business-management-systems) - ERP coursework with Odoo 17: installation, configuration, modules and custom development… · `JavaScript` · 2026-12-27
 * [expense-tracker](https://github.com/joseantoniopastorrivera-dev/expense-tracker) - Personal expense tracking app written in TypeScript · `TypeScript` · 2026-12-23
 * [java-programming](https://github.com/joseantoniopastorrivera-dev/java-programming) - Java programming coursework, exercises and projects for 1st year of DAM · `Java` · 2026-12-23
-* [business-management-systems](https://github.com/joseantoniopastorrivera-dev/business-management-systems) - ERP coursework with Odoo 17: installation, configuration, modules and custom development… · `JavaScript` · 2026-12-23
 * [computer-systems](https://github.com/joseantoniopastorrivera-dev/computer-systems) - Operating systems, hardware, networks, Bash scripting and system administration: theory… · `HTML` · 2026-12-23
 * [development-environments](https://github.com/joseantoniopastorrivera-dev/development-environments) - Development environments coursework: IDEs, version control, testing and UML for 1st year… · `HTML` · 2026-12-23
-* [derHirte-project](https://github.com/joseantoniopastorrivera-dev/derHirte-project) - Official derHirte hub: website, WeekCast podcast resources and project materials · `HTML` · 2026-12-23
-* [multimedia-and-mobile-programming](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming) - C# programming, Unity game engine and multimedia development coursework for 2nd year of… · `C#` · 2026-12-23
 <!-- projects ends -->
 
 </td>
@@ -36,14 +36,14 @@
 > *What I shipped most recently*
 
 <!-- commits starts -->
-* [Merge #49: build mock exams and bring missed questions back in exam-ready 0.4.0](https://github.com/joseantoniopastorrivera-dev/claude-code-skills/commit/6057cbc25e998b60ca7acb84e02d55199ffbb247) in **claude-code-skills** · 2026-12-26
-* [docs(exam-ready): describe 0.4.0 in the README](https://github.com/joseantoniopastorrivera-dev/claude-code-skills/commit/8ab1ee0b6b3a51cdc42da2f009141bc4a50d197a) in **claude-code-skills** · 2026-12-26
-* [docs(exam-ready): add the changelog with the 0.4.0 notes](https://github.com/joseantoniopastorrivera-dev/claude-code-skills/commit/0ff7a70e6523852a3bb4dd2dbbe4ab8fcafe29f6) in **claude-code-skills** · 2026-12-26
-* [Merge #24: move the icon that clears the place out of its button](https://github.com/joseantoniopastorrivera-dev/expense-tracker/commit/ba6382894840c8d85b78ce8c611e42d6465fc9df) in **expense-tracker** · 2026-12-23
-* [Merge #50: tighten exercise statements and restore a formula sign](https://github.com/joseantoniopastorrivera-dev/java-programming/commit/ec6c041c7708960aad96f71964a268da784d78ac) in **java-programming** · 2026-12-23
-* [Merge #22: complete the screenshot index and correct the start note](https://github.com/joseantoniopastorrivera-dev/business-management-systems/commit/242b6df05f9071824f441b792f5d8c4f5d0cc1c1) in **business-management-systems** · 2026-12-23
-* [Merge #18: plain wording and corrected facts](https://github.com/joseantoniopastorrivera-dev/computer-systems/commit/9bf24b3741120187a3d06531b441fe50663869d4) in **computer-systems** · 2026-12-23
-* [fix(app): move the icon that clears the place out of its button](https://github.com/joseantoniopastorrivera-dev/expense-tracker/commit/7b524c157b4e2c354501bfa47951ed125df05219) in **expense-tracker** · 2026-12-23
+* [Merge #57: replace the header topics with action verbs](https://github.com/joseantoniopastorrivera-dev/claude-code-skills/commit/978301d300f0ca24d26ec07a8319dbac3a5832da) in **claude-code-skills** · 2026-12-27
+* [Merge #56: keep a single free edition of the planned plugins](https://github.com/joseantoniopastorrivera-dev/claude-code-skills/commit/08d7cf54cfa2043239a173dddf470ef42468cc42) in **claude-code-skills** · 2026-12-27
+* [docs(readme): replace the header topics with action verbs](https://github.com/joseantoniopastorrivera-dev/claude-code-skills/commit/62ab608fd4664a1ae17cd1f7cafb159ece2378ce) in **claude-code-skills** · 2026-12-27
+* [Merge #98: add the unity animations project](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming/commit/1fb5630534ab7793bd998b6a912d91967c98bbcf) in **multimedia-and-mobile-programming** · 2026-12-27
+* [Merge #28: implement the busy-wait mailbox](https://github.com/joseantoniopastorrivera-dev/services-and-processes-programming/commit/b007864c6e7611c30ffdb07052ed98f6ed8203a1) in **services-and-processes-programming** · 2026-12-27
+* [Merge #23: add the reworded report of practical 3](https://github.com/joseantoniopastorrivera-dev/business-management-systems/commit/8ea5a1db59249c9e414c350537433aedfe56ef88) in **business-management-systems** · 2026-12-27
+* [chore(ut2): update the IntelliJ settings of blocks 5 to 7](https://github.com/joseantoniopastorrivera-dev/services-and-processes-programming/commit/c61c8a59fb42fc157d983f82c39fb9e07c747be7) in **services-and-processes-programming** · 2026-12-27
+* [chore(gitignore): ignore the IntelliJ workspace file](https://github.com/joseantoniopastorrivera-dev/services-and-processes-programming/commit/d97cd555e4a1170b8c15c19bf9b46aa486e6d6bf) in **services-and-processes-programming** · 2026-12-27
 <!-- commits ends -->
 
 </td>
