@@ -18,14 +18,14 @@
 > *Sorted by last push · updated daily*
 
 <!-- projects starts -->
-* [claude-code-skills](https://github.com/joseantoniopastorrivera-dev/claude-code-skills) - Free-to-use skills for Claude Code and Cowork, in a plugin marketplace: study for exams… · `Python` · 2026-12-27
-* [multimedia-and-mobile-programming](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming) - C# programming, Unity game engine and multimedia development coursework for 2nd year of… · `C#` · 2026-12-27
-* [services-and-processes-programming](https://github.com/joseantoniopastorrivera-dev/services-and-processes-programming) - Multithreading, concurrent processes, network sockets and secure services coursework for… · `Java` · 2026-12-27
-* [business-management-systems](https://github.com/joseantoniopastorrivera-dev/business-management-systems) - ERP coursework with Odoo 17: installation, configuration, modules and custom development… · `JavaScript` · 2026-12-27
-* [expense-tracker](https://github.com/joseantoniopastorrivera-dev/expense-tracker) - Personal expense tracking app written in TypeScript · `TypeScript` · 2026-12-23
-* [java-programming](https://github.com/joseantoniopastorrivera-dev/java-programming) - Java programming coursework, exercises and projects for 1st year of DAM · `Java` · 2026-12-23
-* [computer-systems](https://github.com/joseantoniopastorrivera-dev/computer-systems) - Operating systems, hardware, networks, Bash scripting and system administration: theory… · `HTML` · 2026-12-23
-* [development-environments](https://github.com/joseantoniopastorrivera-dev/development-environments) - Development environments coursework: IDEs, version control, testing and UML for 1st year… · `HTML` · 2026-12-23
+* [java-programming](https://github.com/joseantoniopastorrivera-dev/java-programming) - Java programming coursework, exercises and projects for 1st year of DAM · `Java` · 2026-12-28
+* [claude-code-skills](https://github.com/joseantoniopastorrivera-dev/claude-code-skills) - Free-to-use skills for Claude Code and Cowork, in a plugin marketplace: study for exams… · `Python` · 2026-12-28
+* [sustainability-in-productive-systems](https://github.com/joseantoniopastorrivera-dev/sustainability-in-productive-systems) - Applied sustainability coursework: eco-efficiency, circular economy and environmental… · 2026-12-28
+* [personal-employability-pathway-i](https://github.com/joseantoniopastorrivera-dev/personal-employability-pathway-i) - Coursework for IPE I (1st year of DAM): labor law, occupational risk prevention… · 2026-12-28
+* [derHirte-project](https://github.com/joseantoniopastorrivera-dev/derHirte-project) - Official derHirte hub: website, WeekCast podcast resources and project materials · `HTML` · 2026-12-28
+* [diabetes-tracker-app](https://github.com/joseantoniopastorrivera-dev/diabetes-tracker-app) - Telegram bot that logs diabetes data from text, voice notes and sensor screenshots with… · `Python` · 2026-12-28
+* [professional-english](https://github.com/joseantoniopastorrivera-dev/professional-english) - Technical English coursework: reading, grammar, vocabulary and professional communication… · 2026-12-28
+* [mysql-databases](https://github.com/joseantoniopastorrivera-dev/mysql-databases) - Database design, SQL programming and administration coursework for 1st year of DAM · 2026-12-28
 <!-- projects ends -->
 
 </td>
@@ -36,14 +36,14 @@
 > *Newest first · updated daily*
 
 <!-- commits starts -->
-* [Merge #57: replace the header topics with action verbs](https://github.com/joseantoniopastorrivera-dev/claude-code-skills/commit/978301d300f0ca24d26ec07a8319dbac3a5832da) in **claude-code-skills** · 2026-12-27
-* [Merge #56: keep a single free edition of the planned plugins](https://github.com/joseantoniopastorrivera-dev/claude-code-skills/commit/08d7cf54cfa2043239a173dddf470ef42468cc42) in **claude-code-skills** · 2026-12-27
-* [docs(readme): replace the header topics with action verbs](https://github.com/joseantoniopastorrivera-dev/claude-code-skills/commit/62ab608fd4664a1ae17cd1f7cafb159ece2378ce) in **claude-code-skills** · 2026-12-27
-* [Merge #98: add the unity animations project](https://github.com/joseantoniopastorrivera-dev/multimedia-and-mobile-programming/commit/1fb5630534ab7793bd998b6a912d91967c98bbcf) in **multimedia-and-mobile-programming** · 2026-12-27
-* [Merge #28: implement the busy-wait mailbox](https://github.com/joseantoniopastorrivera-dev/services-and-processes-programming/commit/b007864c6e7611c30ffdb07052ed98f6ed8203a1) in **services-and-processes-programming** · 2026-12-27
-* [Merge #23: add the reworded report of practical 3](https://github.com/joseantoniopastorrivera-dev/business-management-systems/commit/8ea5a1db59249c9e414c350537433aedfe56ef88) in **business-management-systems** · 2026-12-27
-* [chore(ut2): update the IntelliJ settings of blocks 5 to 7](https://github.com/joseantoniopastorrivera-dev/services-and-processes-programming/commit/c61c8a59fb42fc157d983f82c39fb9e07c747be7) in **services-and-processes-programming** · 2026-12-27
-* [chore(gitignore): ignore the IntelliJ workspace file](https://github.com/joseantoniopastorrivera-dev/services-and-processes-programming/commit/d97cd555e4a1170b8c15c19bf9b46aa486e6d6bf) in **services-and-processes-programming** · 2026-12-27
+* [Merge #51: simplify five exercise statements](https://github.com/joseantoniopastorrivera-dev/java-programming/commit/bf985ae6d26898e52b3a4a39179ce4b793e1d9a9) in **java-programming** · 2026-12-28
+* [Merge #58: simplify the exam-ready and optimize-computer READMEs](https://github.com/joseantoniopastorrivera-dev/claude-code-skills/commit/0ce98cf315cbfad12a42eb8417569cf78febb75b) in **claude-code-skills** · 2026-12-28
+* [Merge #18: remove two activity 1 documents](https://github.com/joseantoniopastorrivera-dev/sustainability-in-productive-systems/commit/dc945c3a0a93cf9f9dd97d7b334a4f76213e0f57) in **sustainability-in-productive-systems** · 2026-12-28
+* [Merge #18: remove personal documents and the course book](https://github.com/joseantoniopastorrivera-dev/personal-employability-pathway-i/commit/ee59cfa932156556693aa7b385aed2df2561991b) in **personal-employability-pathway-i** · 2026-12-28
+* [Merge #19: simplify two texts on the page](https://github.com/joseantoniopastorrivera-dev/derHirte-project/commit/7e67a001773bedfa922cea0c844b558ae160e49b) in **derHirte-project** · 2026-12-28
+* [docs(ut1): remove two activity 1 documents](https://github.com/joseantoniopastorrivera-dev/sustainability-in-productive-systems/commit/4690595bc80758ec5bc0b2e874526377e4b1c03e) in **sustainability-in-productive-systems** · 2026-12-28
+* [docs(web): shorten the WeekCast 15 blurb](https://github.com/joseantoniopastorrivera-dev/derHirte-project/commit/cbfa0e7ac52e104e6d28c14622960d517aebfcfd) in **derHirte-project** · 2026-12-28
+* [docs(web): simplify the philosophy text](https://github.com/joseantoniopastorrivera-dev/derHirte-project/commit/f1b35c46f1769b20f002397bc35e495e932de086) in **derHirte-project** · 2026-12-28
 <!-- commits ends -->
 
 </td>
