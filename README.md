@@ -20,12 +20,12 @@
 <!-- projects starts -->
 * [claude-academy-lab](https://github.com/joseantoniopastorrivera-dev/claude-academy-lab) - Notes, exercises and skill experiments from Anthropic Academy courses on Claude · `Python` · 2026-12-31
 * [personal-employability-pathway-i](https://github.com/joseantoniopastorrivera-dev/personal-employability-pathway-i) - Coursework for IPE I (1st year of DAM): labor law, occupational risk prevention… · 2026-12-29
-* [java-programming](https://github.com/joseantoniopastorrivera-dev/java-programming) - Java programming coursework, exercises and projects for 1st year of DAM · `Java` · 2026-12-28
 * [claude-code-skills](https://github.com/joseantoniopastorrivera-dev/claude-code-skills) - Free-to-use skills for Claude Code and Cowork, in a plugin marketplace: study for exams… · `Python` · 2026-12-28
 * [sustainability-in-productive-systems](https://github.com/joseantoniopastorrivera-dev/sustainability-in-productive-systems) - Applied sustainability coursework: eco-efficiency, circular economy and environmental… · 2026-12-28
 * [derHirte-project](https://github.com/joseantoniopastorrivera-dev/derHirte-project) - Official derHirte hub: website, WeekCast podcast resources and project materials · `HTML` · 2026-12-28
 * [diabetes-tracker-app](https://github.com/joseantoniopastorrivera-dev/diabetes-tracker-app) - Telegram bot that logs diabetes data from text, voice notes and sensor screenshots with… · `Python` · 2026-12-28
 * [professional-english](https://github.com/joseantoniopastorrivera-dev/professional-english) - Technical English coursework: reading, grammar, vocabulary and professional communication… · 2026-12-28
+* [mysql-databases](https://github.com/joseantoniopastorrivera-dev/mysql-databases) - Database design, SQL programming and administration coursework for 1st year of DAM · 2026-12-28
 <!-- projects ends -->
 
 </td>
@@ -39,10 +39,10 @@
 * [Merge #37: say when a task becomes overdue](https://github.com/joseantoniopastorrivera-dev/claude-academy-lab/commit/2292074dc470dca52ce5a8e9e6b19014fe7646da) in **claude-academy-lab** · 2026-12-31
 * [docs(tasklist): say when a task becomes overdue](https://github.com/joseantoniopastorrivera-dev/claude-academy-lab/commit/bb3afe42ed009ee6f75ac463f240a4cf6b9489f6) in **claude-academy-lab** · 2026-12-31
 * [Update copyright information in README.md](https://github.com/joseantoniopastorrivera-dev/personal-employability-pathway-i/commit/4bf2e58cb6c58ea7d96d60759d9e65b166021b55) in **personal-employability-pathway-i** · 2026-12-29
-* [Merge #51: simplify five exercise statements](https://github.com/joseantoniopastorrivera-dev/java-programming/commit/bf985ae6d26898e52b3a4a39179ce4b793e1d9a9) in **java-programming** · 2026-12-28
 * [Merge #58: simplify the exam-ready and optimize-computer READMEs](https://github.com/joseantoniopastorrivera-dev/claude-code-skills/commit/0ce98cf315cbfad12a42eb8417569cf78febb75b) in **claude-code-skills** · 2026-12-28
 * [Merge #18: remove two activity 1 documents](https://github.com/joseantoniopastorrivera-dev/sustainability-in-productive-systems/commit/dc945c3a0a93cf9f9dd97d7b334a4f76213e0f57) in **sustainability-in-productive-systems** · 2026-12-28
 * [Merge #18: remove personal documents and the course book](https://github.com/joseantoniopastorrivera-dev/personal-employability-pathway-i/commit/ee59cfa932156556693aa7b385aed2df2561991b) in **personal-employability-pathway-i** · 2026-12-28
+* [Merge #19: simplify two texts on the page](https://github.com/joseantoniopastorrivera-dev/derHirte-project/commit/7e67a001773bedfa922cea0c844b558ae160e49b) in **derHirte-project** · 2026-12-28
 * [docs(ut1): remove two activity 1 documents](https://github.com/joseantoniopastorrivera-dev/sustainability-in-productive-systems/commit/4690595bc80758ec5bc0b2e874526377e4b1c03e) in **sustainability-in-productive-systems** · 2026-12-28
 <!-- commits ends -->
 
